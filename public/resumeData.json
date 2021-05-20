@@ -3,7 +3,7 @@
     "name": "Khushi Kothari",
     "occupation": "Frontend Developer",
     "description": "I eat, sleep and breathe React",
-    "image": "profilepic.jpg",
+    "image": "favicon.ico",
     "bio": "Hi there! I am Khushi! You might also know me as codergurl. I've been coding for over 2 years now. I'm a sophomore studying Information and Communication Technology. I would like to call myself a JS developer. I am currently learning ReactJs. I love to make awesome projects on my way to learning new skills.",
     "contactmessage": "Get in touch with me!",
     "email": "khushicap@gmail.com",
@@ -107,49 +107,49 @@
         {
           "title": "Tic Tac Toe (React JS)",
           "category": "",
-          "image": "snapchat.jpg",
+          "image": "ttt.png",
           "url": "https://codepen.io/khushikothari/full/vYgmoNa"
         },
         {
           "title": "Rock Paper Scissors (JS)",
           "category": "",
-          "image": "gmail.jpg",
+          "image": "rock.png",
           "url": "https://codepen.io/khushikothari/full/JjXzxPM"
         },
         {
           "title": "Twitter Character Counter (JS)",
           "category": "",
-          "image": "linkedin.jpg",
+          "image": "twitter.png",
           "url": "https://twitter-word-counter.vercel.app"
         },
         {
           "title": "Meditation Cave (Website)",
           "category": "",
-          "image": "linkedin.jpg",
+          "image": "meditate.png",
           "url": "https://codepen.io/khushikothari/full/BaLPbQG"
         },
         {
           "title": "ToDo List (JS)",
           "category": "",
-          "image": "snapchat.jpg",
+          "image": "todo.png",
           "url": "https://to-do-list-khushi.vercel.app/todoList.html"
         },
         {
           "title": "Multistep form",
           "category": "",
-          "image": "snapchat.jpg",
+          "image": "form.png",
           "url": "https://codepen.io/khushikothari/project/full/XxPKxk"
         },
         {
           "title": "Profile Card (CSS design)",
           "category": "",
-          "image": "snapchat.jpg",
+          "image": "card.png",
           "url": "https://profile-card-pied-three.vercel.app"
         },
         {
           "title": "Pick from color panel (HTML)",
           "category": "",
-          "image": "snapchat.jpg",
+          "image": "color.png",
           "url": "https://color-picker-rho.vercel.app"
         }
     ]
