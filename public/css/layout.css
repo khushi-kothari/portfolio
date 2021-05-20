@@ -65,7 +65,7 @@ header .banner-text {
 }
 header .banner-text h1 {
   font: 90px/1.1em "opensans-bold", sans-serif;
-  color: rgb(210, 252, 255);
+  color: #ffffff;
   letter-spacing: -2px;
   margin: 0 auto 18px auto;
   text-shadow: 0px 1px 3px rgba(65, 65, 65, 0.8);
