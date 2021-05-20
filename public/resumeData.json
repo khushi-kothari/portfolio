@@ -10,6 +10,7 @@
     "address": {
       "city": "Bhavnagar",
       "state": "Gujarat",
+      "zip": "W3B D3V"
     },
     "website": "https://www.papareact.com/course",
     "resumedownload": "http://papareact.com",
@@ -58,6 +59,14 @@
         "description": "Graduated with 87% in GSEB"
       }
     ],
+    "work": [
+      {
+        "company": "Projects",
+        "title": "",
+        "years": "2019 - Present",
+        "description": "Working on making some awesome projects."
+      }
+    ],
     "skills": [
       {
         "name": "C",
@@ -95,54 +104,54 @@
   },
   "portfolio": {
     "projects": [
-      {
-        "title": "Tic Tac Toe (React JS)",
-        "category": "",
-        "image": "snapchat.jpg",
-        "url": "https://codepen.io/khushikothari/full/vYgmoNa"
-      },
-      {
-        "title": "Rock Paper Scissors (JS)",
-        "category": "",
-        "image": "gmail.jpg",
-        "url": "https://codepen.io/khushikothari/full/JjXzxPM"
-      },
-      {
-        "title": "Twitter Character Counter (JS)",
-        "category": "",
-        "image": "linkedin.jpg",
-        "url": "https://twitter-word-counter.vercel.app"
-      },
-      {
-        "title": "Meditation Cave (Website)",
-        "category": "",
-        "image": "linkedin.jpg",
-        "url": "https://codepen.io/khushikothari/full/BaLPbQG"
-      },
-      {
-        "title": "ToDo List (JS)",
-        "category": "",
-        "image": "snapchat.jpg",
-        "url": "https://to-do-list-khushi.vercel.app/todoList.html"
-      },
-      {
-        "title": "Multistep form",
-        "category": "",
-        "image": "snapchat.jpg",
-        "url": "https://codepen.io/khushikothari/project/full/XxPKxk"
-      },
-      {
-        "title": "Profile Card (CSS design)",
-        "category": "",
-        "image": "snapchat.jpg",
-        "url": "https://profile-card-pied-three.vercel.app"
-      },
-      {
-        "title": "Pick from color panel (HTML)",
-        "category": "",
-        "image": "snapchat.jpg",
-        "url": "https://color-picker-rho.vercel.app"
-      }
+        {
+          "title": "Tic Tac Toe (React JS)",
+          "category": "",
+          "image": "snapchat.jpg",
+          "url": "https://codepen.io/khushikothari/full/vYgmoNa"
+        },
+        {
+          "title": "Rock Paper Scissors (JS)",
+          "category": "",
+          "image": "gmail.jpg",
+          "url": "https://codepen.io/khushikothari/full/JjXzxPM"
+        },
+        {
+          "title": "Twitter Character Counter (JS)",
+          "category": "",
+          "image": "linkedin.jpg",
+          "url": "https://twitter-word-counter.vercel.app"
+        },
+        {
+          "title": "Meditation Cave (Website)",
+          "category": "",
+          "image": "linkedin.jpg",
+          "url": "https://codepen.io/khushikothari/full/BaLPbQG"
+        },
+        {
+          "title": "ToDo List (JS)",
+          "category": "",
+          "image": "snapchat.jpg",
+          "url": "https://to-do-list-khushi.vercel.app/todoList.html"
+        },
+        {
+          "title": "Multistep form",
+          "category": "",
+          "image": "snapchat.jpg",
+          "url": "https://codepen.io/khushikothari/project/full/XxPKxk"
+        },
+        {
+          "title": "Profile Card (CSS design)",
+          "category": "",
+          "image": "snapchat.jpg",
+          "url": "https://profile-card-pied-three.vercel.app"
+        },
+        {
+          "title": "Pick from color panel (HTML)",
+          "category": "",
+          "image": "snapchat.jpg",
+          "url": "https://color-picker-rho.vercel.app"
+        }
     ]
-  },
+  }
 }
