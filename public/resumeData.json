@@ -10,12 +10,12 @@
     "phone": "+91 1234567890",
     "address": {
       "street": "Dev Street",
-      "city": "Bhavnagar",
-      "state": "Gujarat",
+      "city": "Gujarat",
+      "state": "Devosphere",
       "zip": "W3B D3V"
     },
-    "website": "https://www.papareact.com/course",
-    "resumedownload": "http://papareact.com",
+    "website": "https://khushi-portfolio-sandy.vercel.app",
+    "resumedownload": "https://khushi-portfolio-sandy.vercel.app",
     "social": [
       {
         "name": "linkedin",
