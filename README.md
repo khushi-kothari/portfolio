@@ -1,8 +1,8 @@
-# PAPA React JS Resume Starter Pack and Digital Portfolio
+# Khushi Kothari's Resume and Portfolio
 
-![PAPA React JS Portfolio Starter Pack](resume-screenshot.jpg?raw=true "PAPA React JS Portfolio Stater Pack ")
+![Khushi Kothari Resume and Portfolio](resume-screenshot.jpg?raw=true "Khushi Kothari Resume and Portfolio ")
 
-### <a href="https://resume-portfolio-starter-pack.herokuapp.com">LIVE DEMO</a>
+### <a href="https://khushi-portfolio-sandy.vercel.app">LIVE DEMO</a>
 
 ## Resume Starter Pack Description
 
