@@ -148,7 +148,8 @@ ul#nav {
    width: auto;
 
    /* center align the menu */
-   text-align: center;
+   text-align: right;
+   margin-right: 40px;
 }
 ul#nav li {
    position: relative;
