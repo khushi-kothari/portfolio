@@ -7,7 +7,9 @@
     "bio": "Hi there! I am Khushi! You might also know me as codergurl. I've been coding for over 2 years now. I'm a sophomore studying Information and Communication Technology. I would like to call myself a JS developer. I am currently learning ReactJs. I love to make awesome projects on my way to learning new skills.",
     "contactmessage": "Get in touch with me!",
     "email": "khushicap@gmail.com",
+    "phone": "+91 1234567890",
     "address": {
+      "street": "Dev Street",
       "city": "Bhavnagar",
       "state": "Gujarat",
       "zip": "W3B D3V"
