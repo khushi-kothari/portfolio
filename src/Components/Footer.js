@@ -22,8 +22,8 @@ const Footer = ({ data }) => {
           <ul className="copyright">
             <li>
               Made by{" "}
-              <a title="PAPA" href="http://www.papareact.com/">
-                PAPA
+              <a title="Khushi" href="https://github.com/khushi-kothari/">
+                Khushi Kothari
               </a>
             </li>
           </ul>

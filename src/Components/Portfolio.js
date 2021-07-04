@@ -12,11 +12,11 @@ const Portfolio = ({ data }) => {
               <img alt={projects.title} src={projectImage}/>
               <div className="overlay">
                 <div className="portfolio-item-meta">
-                  <h5>{projects.title}</h5>
-                  <p>{projects.category}</p>
+                  <h3 style={{color: "white"}}>{projects.title}</h3>
+                  <p style={{color: "grey"}}>{projects.category}</p>
                 </div>
               </div>
-              <div className="link-icon">
+              <div className="link-icon" style={{color: "lightGrey"}}>
                 <i className="fa fa-link"></i>
               </div>
             </a>
@@ -34,7 +34,7 @@ const Portfolio = ({ data }) => {
 
           <div
             id="portfolio-wrapper"
-            className="bgrid-halves s-bgrid-thirds cf"
+            className="bgrid-halves cf"
           >
             {projects}
           </div>

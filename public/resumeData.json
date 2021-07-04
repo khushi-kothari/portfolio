@@ -107,50 +107,56 @@
   "portfolio": {
     "projects": [
         {
-          "title": "Tic Tac Toe (React JS)",
-          "category": "",
-          "image": "ttt.png",
+          "title": "Amazon",
+          "category": "React JS",
+          "image": "ama.jpg",
+          "url": "https://amazon-clone-khushi.vercel.app"
+        },
+        {
+          "title": "Tic Tac Toe",
+          "category": "React JS",
+          "image": "ttt.jpg",
           "url": "https://codepen.io/khushikothari/full/vYgmoNa"
         },
         {
-          "title": "Rock Paper Scissors (JS)",
-          "category": "",
-          "image": "rock.png",
+          "title": "Rock Paper Scissors",
+          "category": "JS",
+          "image": "rps.jpg",
           "url": "https://codepen.io/khushikothari/full/JjXzxPM"
         },
         {
-          "title": "Twitter Character Counter (JS)",
-          "category": "",
-          "image": "twitter.png",
+          "title": "Twitter Character Counter",
+          "category": "JS",
+          "image": "tweet.jpg",
           "url": "https://twitter-word-counter.vercel.app"
         },
         {
-          "title": "Meditation Cave (Website)",
-          "category": "",
-          "image": "meditate.png",
+          "title": "Meditation Cave",
+          "category": "Website",
+          "image": "med1.jpg",
           "url": "https://codepen.io/khushikothari/full/BaLPbQG"
         },
         {
-          "title": "ToDo List (JS)",
-          "category": "",
-          "image": "todo.png",
+          "title": "ToDo List",
+          "category": "JS",
+          "image": "gotta.jpg",
           "url": "https://to-do-list-khushi.vercel.app/todoList.html"
         },
         {
           "title": "Multistep form",
-          "category": "",
-          "image": "form.png",
+          "category": "HTML, CSS, Bootstrap",
+          "image": "form.jpg",
           "url": "https://codepen.io/khushikothari/project/full/XxPKxk"
         },
         {
           "title": "Profile Card (CSS design)",
-          "category": "",
+          "category": "HTML, CSS, Bootstrap",
           "image": "card.png",
           "url": "https://profile-card-pied-three.vercel.app"
         },
         {
-          "title": "Pick from color panel (HTML)",
-          "category": "",
+          "title": "Pick from color panel",
+          "category": "HTML",
           "image": "color.png",
           "url": "https://color-picker-rho.vercel.app"
         }

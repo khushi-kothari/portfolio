@@ -7,7 +7,7 @@ import Resume from "./Components/Resume";
 import Contact from "./Components/Contact";
 import Portfolio from "./Components/Portfolio";
 import "./styles/global.css"
-
+import "tailwindcss/tailwind.css"
 import "./App.css";
 
 const App = () => {

@@ -1,5 +1,6 @@
 import React from "react";
 import TypeWriter from "react-typewriter";
+import "../styles/global.css"
 
 const Header = ({ data }) => {
   if (data) {
@@ -71,10 +72,12 @@ const Header = ({ data }) => {
       </div>
 
       <p className="scrolldown">
-        <a className="smoothscroll" href="#about">
-          <i className="icon-down-circle"></i>
+        <a className="smoothscroll" href="#portfolio">
+          <i className="icon-down-circle animate-bounce"></i>
         </a>
+        <div className="h-11 w-44 bg-pink-300 animate-bounce z-100 border-black">Hello</div>
       </p>
+      
     </header>
   );
 };
