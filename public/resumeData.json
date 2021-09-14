@@ -107,14 +107,26 @@
   "portfolio": {
     "projects": [
         {
+          "title": "Purple Bell",
+          "category": "React",
+          "image": "veeterzy-UwBrS-qRMHo-unsplash.jpeg",
+          "url": "https://purplebell.vercel.app/"
+        },
+        {
+          "title": "Emotion Tracker",
+          "category": "React, Python, APIs",
+          "image": "Emotion.jpeg",
+          "url": "https://tweety-emotion-tracker.vercel.app/"
+        },
+        {
           "title": "Amazon",
-          "category": "React JS",
+          "category": "React, Next.js, Firebase",
           "image": "ama.jpg",
           "url": "https://amazon-clone-khushi.vercel.app"
         },
         {
           "title": "Tic Tac Toe",
-          "category": "React JS",
+          "category": "React",
           "image": "ttt.jpg",
           "url": "https://codepen.io/khushikothari/full/vYgmoNa"
         },
@@ -123,6 +135,18 @@
           "category": "JS",
           "image": "rps.jpg",
           "url": "https://rock-paper-scissors-game-khushi.netlify.app"
+        },
+        {
+          "title": "Github Timeline",
+          "category": "React, APIs",
+          "image": "git-rt.jpeg",
+          "url": "rt-timeline.vercel.app"
+        },
+        {
+          "title": "Clock Wallpaper",
+          "category": "React, APIs",
+          "image": "clkwall.jpeg",
+          "url": "clock-wallpaper.vercel.app"
         },
         {
           "title": "Twitter Character Counter",
@@ -137,10 +161,28 @@
           "url": "https://codepen.io/khushikothari/full/BaLPbQG"
         },
         {
+          "title": "Shopping Cart",
+          "category": "React",
+          "image": "shop-cart.jpeg",
+          "url": "shopping-cart-beta-seven.vercel.app"
+        },
+        {
           "title": "ToDo List",
           "category": "JS",
           "image": "gotta.jpg",
           "url": "https://to-do-list-brown.vercel.app"
+        },
+        {
+          "title": "A Tribute",
+          "category": "HTML, CSS, Bootsrap",
+          "image": "tribute.jpeg",
+          "url": "tribute-page-seven.vercel.app"
+        },
+        {
+          "title": "Survey form",
+          "category": "HTML, CSS, Bootstrap",
+          "image": "survey form (2).jpeg",
+          "url": "survey-form-kk.vercel.app/"
         },
         {
           "title": "Multistep form",
@@ -149,16 +191,34 @@
           "url": "https://codepen.io/khushikothari/project/full/XxPKxk"
         },
         {
+          "title": "Payment form",
+          "category": "HTML, CSS, Bootstrap",
+          "image": "pay-form.jpeg",
+          "url": "payment-form-six.vercel.app/"
+        },
+        {
           "title": "Profile Card (CSS design)",
           "category": "HTML, CSS, Bootstrap",
           "image": "card.png",
           "url": "https://profile-card-pied-three.vercel.app"
         },
         {
-          "title": "Pick from color panel",
-          "category": "HTML",
+          "title": "Color Picker",
+          "category": "HTML, JS",
           "image": "color.png",
           "url": "https://color-picker-rho.vercel.app"
+        },
+        {
+          "title": "Alter Colors",
+          "category": "JS",
+          "image": "color-changer.jpeg",
+          "url": "color-changer.khushi-kothari.vercel.app"
+        },
+        {
+          "title": "E-book Store",
+          "category": "React, APIs",
+          "image": "E-book.jpeg",
+          "url": "e-book-store.vercel.app/"
         }
     ]
   }
