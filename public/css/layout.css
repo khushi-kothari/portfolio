@@ -551,13 +551,14 @@ ul#nav li.current a {
 }
 
 .link-icon {
-  padding: 40px 0;
+  padding: 50px 0;
 }
 
 .portfolio-item .item-wrap img {
   vertical-align: bottom;
 }
 .portfolio-item .portfolio-item-meta {
+  text-align: center;
   padding: 18px;
 }
 .portfolio-item .portfolio-item-meta h5 {
