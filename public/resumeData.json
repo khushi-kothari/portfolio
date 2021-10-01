@@ -140,13 +140,13 @@
           "title": "Github Timeline",
           "category": "React, APIs",
           "image": "git-rt.jpeg",
-          "url": "rt-timeline.vercel.app"
+          "url": "https://rt-timeline.vercel.app/"
         },
         {
           "title": "Clock Wallpaper",
           "category": "React, APIs",
           "image": "clkwall.jpeg",
-          "url": "clock-wallpaper.vercel.app"
+          "url": "https://clock-wallpaper.vercel.app/"
         },
         {
           "title": "Twitter Character Counter",
@@ -164,7 +164,7 @@
           "title": "Shopping Cart",
           "category": "React",
           "image": "shop-cart.jpeg",
-          "url": "shopping-cart-beta-seven.vercel.app"
+          "url": "https://shopping-cart-beta-seven.vercel.app/"
         },
         {
           "title": "ToDo List",
@@ -176,13 +176,13 @@
           "title": "A Tribute",
           "category": "HTML, CSS, Bootsrap",
           "image": "tribute.jpeg",
-          "url": "tribute-page-seven.vercel.app"
+          "url": "https://tribute-page-seven.vercel.app/"
         },
         {
           "title": "Survey form",
           "category": "HTML, CSS, Bootstrap",
           "image": "survey form (2).jpeg",
-          "url": "survey-form-kk.vercel.app/"
+          "url": "https://survey-form-kk.vercel.app/"
         },
         {
           "title": "Multistep form",
@@ -194,7 +194,7 @@
           "title": "Payment form",
           "category": "HTML, CSS, Bootstrap",
           "image": "pay-form.jpeg",
-          "url": "payment-form-six.vercel.app/"
+          "url": "https://payment-form-six.vercel.app/"
         },
         {
           "title": "Profile Card (CSS design)",
@@ -212,13 +212,13 @@
           "title": "Alter Colors",
           "category": "JS",
           "image": "color-changer.jpeg",
-          "url": "color-changer.khushi-kothari.vercel.app"
+          "url": "https://color-changer.khushi-kothari.vercel.app/"
         },
         {
           "title": "E-book Store",
           "category": "React, APIs",
           "image": "E-book.jpeg",
-          "url": "e-book-store.vercel.app/"
+          "url": "https://e-book-store.vercel.app/"
         }
     ]
   }
