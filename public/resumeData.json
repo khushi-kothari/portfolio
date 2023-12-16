@@ -167,52 +167,10 @@
           "url": "https://shopping-cart-khushi.vercel.app/"
         },
         {
-          "title": "ToDo List",
-          "category": "JS",
-          "image": "gotta.jpg",
-          "url": "https://to-do-list-brown.vercel.app"
-        },
-        {
-          "title": "A Tribute",
-          "category": "HTML, CSS, Bootsrap",
-          "image": "tribute.jpeg",
-          "url": "https://tribute-page-seven.vercel.app/"
-        },
-        {
-          "title": "Survey form",
-          "category": "HTML, CSS, Bootstrap",
-          "image": "survey form (2).jpeg",
-          "url": "https://survey-form-kk.vercel.app/"
-        },
-        {
-          "title": "Multistep form",
-          "category": "HTML, CSS, Bootstrap",
-          "image": "form.jpg",
-          "url": "https://codepen.io/khushikothari/project/full/XxPKxk"
-        },
-        {
-          "title": "Payment form",
-          "category": "HTML, CSS, Bootstrap",
-          "image": "pay-form.jpeg",
-          "url": "https://payment-form-six.vercel.app/"
-        },
-        {
           "title": "Profile Card (CSS design)",
           "category": "HTML, CSS, Bootstrap",
           "image": "card.png",
           "url": "https://profile-card-pied-three.vercel.app"
-        },
-        {
-          "title": "Color Picker",
-          "category": "HTML, JS",
-          "image": "color.png",
-          "url": "https://color-picker-rho.vercel.app"
-        },
-        {
-          "title": "Alter Colors",
-          "category": "JS",
-          "image": "color-changer.jpeg",
-          "url": "https://color-changer.khushi-kothari.vercel.app/"
         },
         {
           "title": "E-book Store",
