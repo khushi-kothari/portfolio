@@ -207,7 +207,7 @@
           "category": "HTML, CSS, Bootstrap",
           "image": "card.png",
           "url": "https://profile-card-pied-three.vercel.app"
-        },
-    ],  
+        }
+    ]  
   }
 }
