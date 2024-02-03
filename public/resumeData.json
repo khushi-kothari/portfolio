@@ -78,7 +78,7 @@
         "company": "Nextun Pvt. Ltd.",
         "title": "Frontend Freelancer",
         "years": "Aug 2022 - Sep 2022",
-        "description": "Working on making some awesome projects."
+        "description": ""
       },
       {
         "company": "Team Furrier",
@@ -101,28 +101,12 @@
     ],
     "skills": [
       {
-        "name": "C",
-        "level": "100%"
-      },
-      {
-        "name": "Cpp",
-        "level": "80%"
-      },
-      {
         "name": "ReactJs",
-        "level": "70%"
-      },
-      {
-        "name": "Git",
-        "level": "50%"
+        "level": "85%"
       },
       {
         "name": "JavaScript",
-        "level": "95%"
-      },
-      {
-        "name": "Web Development",
-        "level": "95%"
+        "level": "90%"
       },
       {
         "name": "Data Structures and Algorithms",
@@ -130,8 +114,24 @@
       },
       {
         "name": "Database Management Systems",
-        "level": "60%"
-      }
+        "level": "80%"
+      },
+      {
+        "name": "Git",
+        "level": "95%"
+      },
+      {
+        "name": "Web Development",
+        "level": "95%"
+      },
+      {
+        "name": "C",
+        "level": "80%"
+      },
+      {
+        "name": "Cpp",
+        "level": "80%"
+      },
     ]
   },
   "portfolio": {
