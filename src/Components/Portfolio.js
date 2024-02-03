@@ -10,7 +10,7 @@ const Portfolio = ({ data }) => {
           <div className="item-wrap">
             <a href={projects.url} title={projects.title}>
               <img alt={projects.title} src={projectImage} 
-                   style={{ height: '35vh !important', width: '100% !important' }}/>
+                   style={{ height: '35vh !important' }} width='100%'/>
               <div className="overlay">
                 <div className="portfolio-item-meta">
                   <h3 style={{color: "white"}}>{projects.title}</h3>
