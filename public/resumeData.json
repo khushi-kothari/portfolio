@@ -99,25 +99,25 @@
         "description": "Working on making some awesome projects."
       }
     ],
-    "skills": [
+"skills": [
       {
-        "name": "ReactJs",
-        "level": "85%"
+        "name": "C",
+        "level": "100%"
       },
       {
-        "name": "JavaScript",
-        "level": "90%"
-      },
-      {
-        "name": "Data Structures and Algorithms",
-        "level": "70%"
-      },
-      {
-        "name": "Database Management Systems",
+        "name": "Cpp",
         "level": "80%"
       },
       {
+        "name": "ReactJs",
+        "level": "70%"
+      },
+      {
         "name": "Git",
+        "level": "50%"
+      },
+      {
+        "name": "JavaScript",
         "level": "95%"
       },
       {
@@ -125,13 +125,13 @@
         "level": "95%"
       },
       {
-        "name": "C",
-        "level": "80%"
+        "name": "Data Structures and Algorithms",
+        "level": "70%"
       },
       {
-        "name": "Cpp",
-        "level": "80%"
-      },
+        "name": "Database Management Systems",
+        "level": "60%"
+      }
     ]
   },
   "portfolio": {
@@ -139,13 +139,13 @@
         {
           "title": "Piñasta",
           "category": "React, APIs, Sanity, Google Oauth",
-          "image": "https://images.unsplash.com/photo-1519160558534-579f5106e43f?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "image": "socialApp.jpeg",
           "url": "https://pinasta.netlify.app/"
         },
         {
           "title": "True Rumours",
           "category": "React, APIs, Stripe, Auth0",
-          "image": "https://images.unsplash.com/photo-1582079768266-e65af1ad8d3a?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "image": "news.jpeg",
           "url": "https://true-rumours-five.vercel.app/"
         },
         {
@@ -157,7 +157,7 @@
         {
           "title": "OutReacher",
           "category": "React, Tailwind",
-          "image": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "image": "job.jpeg",
           "url": "https://out-reacher.vercel.app/"
         },
         {
