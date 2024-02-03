@@ -101,38 +101,34 @@
     ],
     "skills": [
       {
-        "name": "C",
-        "level": "100%"
-      },
-      {
-        "name": "Cpp",
-        "level": "80%"
-      },
-      {
         "name": "ReactJs",
-        "level": "70%"
-      },
-      {
-        "name": "Git",
-        "level": "50%"
+        "level": "80%"
       },
       {
         "name": "JavaScript",
         "level": "95%"
       },
       {
-        "name": "Web Development",
-        "level": "95%"
+        "name": "Tailwind CSS",
+        "level": "100%"
       },
       {
         "name": "Data Structures and Algorithms",
         "level": "70%"
       },
       {
-        "name": "Database Management Systems",
+        "name": "DBMS (MySQL, MongoDB)",
         "level": "60%"
-      }
-    ]
+      },
+      {
+        "name": "Git & Github",
+        "level": "95%"
+      },
+      {
+        "name": "C & C++",
+        "level": "80%"
+      },
+    ],
   },
   "portfolio": {
     "projects": [
