@@ -132,11 +132,11 @@
   },
   "portfolio": {
     "projects": [
-        {
-          "title": "Piñasta",
-          "category": "React, APIs, Sanity, Google Oauth",
-          "image": "social.jpeg",
-          "url": "https://pinasta.netlify.app/"
+      {
+          "title": "OutReacher",
+          "category": "React, Tailwind",
+          "image": "job.jpeg",
+          "url": "https://out-reacher.vercel.app/"
         },
         {
           "title": "True Rumours",
@@ -151,10 +151,10 @@
           "url": "https://rtgt.vercel.app/"
         },
         {
-          "title": "OutReacher",
-          "category": "React, Tailwind",
-          "image": "job.jpeg",
-          "url": "https://out-reacher.vercel.app/"
+          "title": "Piñasta",
+          "category": "React, APIs, Sanity, Google Oauth",
+          "image": "social.jpeg",
+          "url": "https://pinasta.netlify.app/"
         },
         {
           "title": "E-commerce",
