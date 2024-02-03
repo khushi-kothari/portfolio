@@ -63,6 +63,36 @@
     ],
     "work": [
       {
+        "company": "ReactiveSearch",
+        "title": "Frontend Engineer",
+        "years": "Jan 2023 - Present",
+        "description": ""
+      },
+      {
+        "company": "ReactiveSearch",
+        "title": "Frontend Developer Intern",
+        "years": "Oct 2022 - Jan 2023",
+        "description": ""
+      },
+      {
+        "company": "Nextun Pvt. Ltd.",
+        "title": "Frontend Freelancer",
+        "years": "Aug 2022 - Sep 2022",
+        "description": "Working on making some awesome projects."
+      },
+      {
+        "company": "Team Furrier",
+        "title": "Web Developer Intern",
+        "years": "Jan 2022 - Mar 2022",
+        "description": ""
+      },
+      {
+        "company": "iDO - Leading Innovations Pvt. Ltd.",
+        "title": "Web Developer Intern",
+        "years": "Jan 2022 - Mar 2022",
+        "description": ""
+      },
+      {
         "company": "Projects",
         "title": "",
         "years": "2019 - Present",
