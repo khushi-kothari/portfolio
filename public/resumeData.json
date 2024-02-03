@@ -24,7 +24,7 @@
       },
       {
         "name": "instagram",
-        "url": "https://www.instagram.com/khushikothari19",
+        "url": "https://www.instagram.com/codergurl",
         "className": "fa fa-instagram"
       },
       {
@@ -63,36 +63,6 @@
     ],
     "work": [
       {
-        "company": "ReactiveSearch",
-        "title": "Frontend Engineer",
-        "years": "Jan 2023 - Present",
-        "description": ""
-      },
-      {
-        "company": "ReactiveSearch",
-        "title": "Frontend Developer Intern",
-        "years": "Oct 2022 - Jan 2023",
-        "description": ""
-      },
-      {
-        "company": "Nextun Pvt. Ltd.",
-        "title": "Frontend Freelancer",
-        "years": "Aug 2022 - Sep 2022",
-        "description": "Working on making some awesome projects."
-      },
-      {
-        "company": "Team Furrier",
-        "title": "Web Developer Intern",
-        "years": "Jan 2022 - Mar 2022",
-        "description": ""
-      },
-      {
-        "company": "iDO - Leading Innovations Pvt. Ltd.",
-        "title": "Web Developer Intern",
-        "years": "Jan 2022 - Mar 2022",
-        "description": ""
-      },
-      {
         "company": "Projects",
         "title": "",
         "years": "2019 - Present",
@@ -101,61 +71,41 @@
     ],
     "skills": [
       {
-        "name": "ReactJs",
+        "name": "C",
+        "level": "100%"
+      },
+      {
+        "name": "Cpp",
         "level": "80%"
+      },
+      {
+        "name": "ReactJs",
+        "level": "70%"
+      },
+      {
+        "name": "Git",
+        "level": "50%"
       },
       {
         "name": "JavaScript",
         "level": "95%"
       },
       {
-        "name": "Tailwind CSS",
-        "level": "100%"
+        "name": "Web Development",
+        "level": "95%"
       },
       {
         "name": "Data Structures and Algorithms",
         "level": "70%"
       },
       {
-        "name": "DBMS (MySQL, MongoDB)",
+        "name": "Database Management Systems",
         "level": "60%"
-      },
-      {
-        "name": "Git & Github",
-        "level": "95%"
-      },
-      {
-        "name": "C & C++",
-        "level": "80%"
-      },
+      }
     ]
   },
   "portfolio": {
     "projects": [
-        {
-          "title": "Piñasta",
-          "category": "React, APIs, Sanity, Google Oauth",
-          "image": "https://images.unsplash.com/photo-1519160558534-579f5106e43f?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-          "url": "https://pinasta.netlify.app/"
-        },
-        {
-          "title": "True Rumours",
-          "category": "React, APIs, Stripe, Auth0",
-          "image": "https://images.unsplash.com/photo-1582079768266-e65af1ad8d3a?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-          "url": "https://true-rumours-five.vercel.app/"
-        },
-        {
-          "title": "Git Explore",
-          "category": "React, Github rest api, firestore",
-          "image": "git-rt.jpeg",
-          "url": "https://rtgt.vercel.app/"
-        },
-        {
-          "title": "OutReacher",
-          "category": "React, Tailwind",
-          "image": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-          "url": "https://out-reacher.vercel.app/"
-        },
         {
           "title": "Purple Bell",
           "category": "React",
@@ -169,16 +119,10 @@
           "url": "https://tweety-emotion-tracker.vercel.app/"
         },
         {
-          "title": "E-commerce",
+          "title": "Amazon",
           "category": "React, Next.js, Firebase",
           "image": "ama.jpg",
           "url": "https://amazon-clone-khushi.vercel.app"
-        },
-        {
-          "title": "Twitter Character Counter",
-          "category": "JS",
-          "image": "tweet.jpg",
-          "url": "https://twitter-word-counter.vercel.app"
         },
         {
           "title": "Tic Tac Toe",
@@ -193,10 +137,22 @@
           "url": "https://rock-paper-scissors-game-khushi.netlify.app"
         },
         {
+          "title": "Github Timeline",
+          "category": "React, APIs",
+          "image": "git-rt.jpeg",
+          "url": "https://rt-timeline.vercel.app/"
+        },
+        {
           "title": "Clock Wallpaper",
           "category": "React, APIs",
           "image": "clkwall.jpeg",
           "url": "https://clock-wallpaper.vercel.app/"
+        },
+        {
+          "title": "Twitter Character Counter",
+          "category": "JS",
+          "image": "tweet.jpg",
+          "url": "https://twitter-word-counter.vercel.app"
         },
         {
           "title": "Meditation Cave",
@@ -216,6 +172,12 @@
           "image": "card.png",
           "url": "https://profile-card-pied-three.vercel.app"
         },
+        {
+          "title": "E-book Store",
+          "category": "React, APIs",
+          "image": "E-book.jpeg",
+          "url": "https://e-book-store.vercel.app/"
+        }
     ]
   }
 }
