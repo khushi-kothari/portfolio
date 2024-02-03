@@ -137,30 +137,6 @@
   "portfolio": {
     "projects": [
         {
-          "title": "Piñasta",
-          "category": "React, APIs, Sanity, Google Oauth",
-          "image": "socialApp.jpeg",
-          "url": "https://pinasta.netlify.app/"
-        },
-        {
-          "title": "True Rumours",
-          "category": "React, APIs, Stripe, Auth0",
-          "image": "news.jpeg",
-          "url": "https://true-rumours-five.vercel.app/"
-        },
-        {
-          "title": "Git Explore",
-          "category": "React, Github rest api, firestore",
-          "image": "git-rt.jpeg",
-          "url": "https://rtgt.vercel.app/"
-        },
-        {
-          "title": "OutReacher",
-          "category": "React, Tailwind",
-          "image": "job.jpeg",
-          "url": "https://out-reacher.vercel.app/"
-        },
-        {
           "title": "Purple Bell",
           "category": "React",
           "image": "veeterzy-UwBrS-qRMHo-unsplash.jpeg",
@@ -173,16 +149,10 @@
           "url": "https://tweety-emotion-tracker.vercel.app/"
         },
         {
-          "title": "E-commerce",
+          "title": "Amazon",
           "category": "React, Next.js, Firebase",
           "image": "ama.jpg",
           "url": "https://amazon-clone-khushi.vercel.app"
-        },
-        {
-          "title": "Twitter Character Counter",
-          "category": "JS",
-          "image": "tweet.jpg",
-          "url": "https://twitter-word-counter.vercel.app"
         },
         {
           "title": "Tic Tac Toe",
@@ -197,10 +167,22 @@
           "url": "https://rock-paper-scissors-game-khushi.netlify.app"
         },
         {
+          "title": "Github Timeline",
+          "category": "React, APIs",
+          "image": "git-rt.jpeg",
+          "url": "https://rt-timeline.vercel.app/"
+        },
+        {
           "title": "Clock Wallpaper",
           "category": "React, APIs",
           "image": "clkwall.jpeg",
           "url": "https://clock-wallpaper.vercel.app/"
+        },
+        {
+          "title": "Twitter Character Counter",
+          "category": "JS",
+          "image": "tweet.jpg",
+          "url": "https://twitter-word-counter.vercel.app"
         },
         {
           "title": "Meditation Cave",
@@ -220,6 +202,12 @@
           "image": "card.png",
           "url": "https://profile-card-pied-three.vercel.app"
         },
-    ],
+        {
+          "title": "E-book Store",
+          "category": "React, APIs",
+          "image": "E-book.jpeg",
+          "url": "https://e-book-store.vercel.app/"
+        }
+    ]
   }
 }
