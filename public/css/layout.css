@@ -33,13 +33,19 @@ header {
   height: 800px;
   min-height: 500px;
   width: 100%;
-  background: #161415
-    url("https://images.unsplash.com/photo-1604871150076-7355bbef2334?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1050&q=80")
-    no-repeat top center;
+  background: #161415 url("../images/portfolio/Mountain2.jpg") no-repeat top
+    center;
   background-size: cover !important;
   -webkit-background-size: cover !important;
   text-align: center;
-  overflow: hidden;
+  /* overflow: hidden;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover; */
+
+  /* Ensure the header is positioned correctly */
+  position: relative;
 }
 
 /* vertically center banner section */
@@ -62,18 +68,20 @@ header .banner-text {
   width: 100%;
 }
 header .banner-text h1 {
-  font: 90px/1.1em "opensans-bold", sans-serif;
-  color: #fff;
+  font: 52px/1.1em "caveat", sans-serif !important;
+  font-weight: bold !important;
+  color: #0d4c61;
   letter-spacing: -2px;
   margin: 0 auto 18px auto;
-  text-shadow: 0px 1px 3px rgba(0, 0, 0, 0.8);
+  /* text-shadow: 0px 1px 3px rgba(0, 0, 0, 0.8); */
 }
 header .banner-text h3 {
-  font: 18px/1.9em "librebaskerville-regular", serif;
-  color: #a8a8a8;
+  font: 20px/1.9em "opensans", serif !important;
+  font-weight: medium !important;
+  color: #2c6679;
   margin: 0 auto;
   width: 70%;
-  text-shadow: 0px 1px 2px rgba(0, 0, 0, 0.5);
+  /* text-shadow: 0px 1px 2px rgba(0, 0, 0, 0.5); */
 }
 header .banner-text h3 span,
 header .banner-text h3 a {
@@ -82,7 +90,7 @@ header .banner-text h3 a {
 header .banner-text hr {
   width: 60%;
   margin: 18px auto 24px auto;
-  border-color: #2f2d2e;
+  border-color: #2c6679;
   border-color: rgba(150, 150, 150, 0.1);
 }
 
@@ -102,7 +110,7 @@ header .social li a {
   color: #fff;
 }
 header .social li a:hover {
-  color: #11abb0;
+  color: #f06000;
 }
 
 /* scrolldown link */
@@ -126,7 +134,7 @@ header .scrolldown a {
   transition: all 0.3s ease-in-out;
 }
 header .scrolldown a:hover {
-  color: #11abb0;
+  color: #f06000;
 }
 
 /* primary navigation
@@ -142,10 +150,11 @@ header .scrolldown a:hover {
 
 /* nav-wrap */
 #nav-wrap {
-  font: 12px "opensans-bold", sans-serif;
+  font: 20px "caveat", sans-serif !important;
   width: 100%;
-  text-transform: uppercase;
-  letter-spacing: 2.5px;
+  font-weight: bold !important;
+  /* text-transform: uppercase; */
+  /* letter-spacing: 2.5px; */
   margin: 0 auto;
   z-index: 100;
   position: fixed;
@@ -153,7 +162,11 @@ header .scrolldown a:hover {
   top: 0;
 }
 .opaque {
-  background-color: #333;
+  /* background-color: #f0f0f0; */
+  background: rgba(255, 255, 255, 0.65);
+  opacity: 80%;
+  backdrop-filter: blur(100px) !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
 /* hide toggle button */
@@ -185,7 +198,7 @@ ul#nav li a {
   line-height: 32px;
   text-decoration: none;
   text-align: left;
-  color: #fff;
+  color: #2c6679;
 
   -webkit-transition: color 0.2s ease-in-out;
   -moz-transition: color 0.2s ease-in-out;
@@ -198,7 +211,7 @@ ul#nav li a:active {
   background-color: transparent !important;
 }
 ul#nav li.current a {
-  color: #f06000;
+  color: #f06000; //orange
 }
 
 /* ------------------------------------------------------------------ */

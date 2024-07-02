@@ -27,7 +27,12 @@ const About = ({ data }) => {
         <div className="nine columns main-col">
           <h2>About Me</h2>
 
-          <p>{bio}</p>
+          <p>
+            {bio.map((line, index) =>
+              line === " " ? <br key={index} /> : <p key={index}>{line}</p>
+            )}
+          </p>
+          <br />
           <div className="row">
             <div className="columns contact-details">
               <h2>Contact Details</h2>

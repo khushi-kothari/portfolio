@@ -1,5 +1,5 @@
 import React from "react";
-import "../styles/global.css"
+import "../styles/global.css";
 
 const Portfolio = ({ data }) => {
   if (data) {
@@ -9,16 +9,20 @@ const Portfolio = ({ data }) => {
         <div key={projects.title} className="columns portfolio-item">
           <div className="item-wrap">
             <a href={projects.url} title={projects.title}>
-              <img alt={projects.title} src={projectImage} 
-                  id="img-height"
-                   style={{ height: '35vh !important' }} width='100%'/>
+              <img
+                alt={projects.title}
+                src={projectImage}
+                id="img-height"
+                style={{ height: "35vh !important" }}
+                width="100%"
+              />
               <div className="overlay">
                 <div className="portfolio-item-meta">
-                  <h3 style={{color: "white"}}>{projects.title}</h3>
-                  <p style={{color: "grey"}}>{projects.category}</p>
+                  <h3 style={{ color: "white" }}>{projects.title}</h3>
+                  <p style={{ color: "grey" }}>{projects.category}</p>
                 </div>
               </div>
-              <div className="link-icon" style={{color: "lightGrey"}}>
+              <div className="link-icon" style={{ color: "lightGrey" }}>
                 <i className="fa fa-link"></i>
               </div>
             </a>
@@ -32,12 +36,9 @@ const Portfolio = ({ data }) => {
     <section id="portfolio">
       <div className="row">
         <div className="twelve columns collapsed">
-          <h1 style= {{ marginBottom : "70px" }}>Check Out Some of My Works.</h1>
+          <h1 style={{ marginBottom: "70px" }}>Check Out Some of My Works.</h1>
 
-          <div
-            id="portfolio-wrapper"
-            className="bgrid-halves cf"
-          >
+          <div id="portfolio-wrapper" className="bgrid-halves cf">
             {projects}
           </div>
         </div>

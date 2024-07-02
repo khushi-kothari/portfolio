@@ -1,20 +1,35 @@
 {
   "main": {
     "name": "Khushi Kothari",
-    "occupation": "Frontend Developer",
-    "description": "Elevating user experiences through ReactJS",
-    "image": "favicon.ico",
-    "bio": "👋 Hello, I'm Khushi Kothari, a frontend engineer with a keen eye for creating visually appealing, user-friendly interfaces. My goal is to transform ideas into digital experiences that not only function flawlessly but also dazzle with aesthetics. I'm on a lifelong quest to uncover the extraordinary in the ordinary. I've always believed that beauty lies in the smallest of details, and I see the world through the lens of design, color, and structure. From the vibrant hues of a sunset to the subtle gradients in a website's interface, I find inspiration in the rich tapestry of colors that surrounds us. Exploring the spectrum of color and its emotional impact is at the core of my creative process. I am a B.Tech student with my majors in Information & Communication Technology (ICT). My webstack is React.js, Next.js, Redux, TailwindCSS, Javascript, Typescript & Firebase. I love manipulating those APIs from my frontend! Fun Fact : I make cool digital illustrations in my free time!",
+    "occupation": "",
+    "description": "Elevating User Experiences through Empathy and Holistic Design Approach",
+    "image": "Khushi.png",
+    "bio": [ "👋 Hello, I'm Khushi Kothari,",
+"I am passionate about creating beautiful user-friendly interfaces that bring about positive change in society. I believe that small actions we take impact society in the long run.",
+"● I hold a Bachelor's degree in Engineering, majoring in Information & Communication Technology (ICT).",
+"● My web stack includes React.js, Next.js, Redux, TailwindCSS, Javascript, Typescript, and Firebase.",
+"● I love manipulating APIs from my frontend!",
+" ",
+"I'm always striving to grow and improve. My interest in reading non-fiction books and learning about psychology since childhood has shaped me into an individual who loves to grow daily into a better version of myself. Psychology helps me understand human behavior better, which informs my design approach. My interest in spirituality and meditation has been phenomenal in bringing out the best in me, enhancing critical thinking skills, increasing quality work hours, reducing burnouts, and providing better ways to heal from burnouts and brain fog, relax my mind, focus on work, and improve personal and professional relationships.",
+" ",
+"𝐖𝐡𝐲 𝐝𝐨 𝐈 𝐭𝐡𝐢𝐧𝐤 𝐔𝐗 𝐢𝐬 𝐚 𝐜𝐫𝐮𝐜𝐢𝐚𝐥 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐚 𝐰𝐞𝐛𝐩𝐚𝐠𝐞?",
+"By integrating a user-centered design approach, design psychology, and UX laws and principles, I create experiences that meet both user and company needs. My vision is to bring positive societal changes by taking a holistic design approach, considering the benefit of the whole system or society while also developing for user and company needs. I feel that whatever we create now is shifting societal norms. For example, platforms like Airbnbs, dating sites, food delivery, and transport apps make things more convenient daily, but it is important to consider their long-term societal impact.",
+" ",
+"𝐅𝐮𝐧 𝐅𝐚𝐜𝐭:",
+"In my free time, I love creating digital illustrations and exploring Buddha's teachings while living in Chiang Mai, Thailand. Meditation has provided me with profound insights and a sense of peace, enriching both my personal and professional life.",
+" ",
+"𝐋𝐞𝐭'𝐬 𝐂𝐨𝐧𝐧𝐞𝐜𝐭:",
+"I'm looking forward to connect and collaborate on projects that enhance user experience and design. Let's transform digital experiences into engaging, user-friendly platforms together. Looking forward to connecting!"],
     "contactmessage": "Get in touch with me!",
     "email": "khushicap@gmail.com",
-    "phone": "+91 1234567890",
+    "phone": "",
     "address": {
-      "street": "Dev Street",
-      "city": "Gujarat",
-      "state": "Devosphere",
-      "zip": "W3B D3V"
+      "street": "",
+      "city": "",
+      "state": "",
+      "zip": ""
     },
-    "website": "https://khushi-portfolio-sandy.vercel.app",
+    "website": "https://khushi-kothari-portfolio.vercel.app/",
     "resumedownload": "https://github.com/khushi-kothari/Resume-Portfolio/raw/main/public/Khushi_Kothari_Resume.pdf",
     "social": [
       {
@@ -24,7 +39,7 @@
       },
       {
         "name": "instagram",
-        "url": "https://www.instagram.com/codergurl",
+        "url": "https://www.instagram.com/khushikothari19",
         "className": "fa fa-instagram"
       },
       {
@@ -63,15 +78,15 @@
     ],
     "work": [
       {
-        "company": "ReactiveSearch",
-        "title": "Frontend Engineer",
-        "years": "Jan 2023 - Present",
+        "company": "Projects",
+        "title": "Working on making some awesome projects.",
+        "years": "2019 - Present",
         "description": ""
       },
       {
         "company": "ReactiveSearch",
-        "title": "Frontend Developer Intern",
-        "years": "Oct 2022 - Jan 2023",
+        "title": "Frontend Engineer",
+        "years": "Oct 2022 - May 2024",
         "description": ""
       },
       {
@@ -91,26 +106,36 @@
         "title": "Web Developer Intern",
         "years": "Jan 2022 - Mar 2022",
         "description": ""
-      },
-      {
-        "company": "Projects",
-        "title": "",
-        "years": "2019 - Present",
-        "description": "Working on making some awesome projects."
       }
     ],
 "skills": [
       {
         "name": "ReactJs",
+        "level": "95%"
+      },
+      {
+        "name": "Typescript & Javascript",
+        "level": "75%"
+      },
+      {
+        "name": "User Experience",
         "level": "85%"
       },
       {
-        "name": "JavaScript",
+        "name": "Figma & Graphic Design",
         "level": "95%"
       },
       {
         "name": "Tailwind CSS",
         "level": "100%"
+      },
+      {
+        "name": "Firebase & Sanity",
+        "level": "90%"
+      },
+      {
+        "name": "Wix, Webflow, Frmaer",
+        "level": "95%"
       },
       {
         "name": "Data Structures and Algorithms",
@@ -132,11 +157,11 @@
   },
   "portfolio": {
     "projects": [
-      {
-          "title": "OutReacher",
-          "category": "React, Tailwind",
-          "image": "job.jpeg",
-          "url": "https://out-reacher.vercel.app/"
+       {
+          "title": "Piñasta",
+          "category": "React, APIs, Sanity, Google Oauth",
+          "image": "social.jpeg",
+          "url": "https://pin-journal.vercel.app/"
         },
         {
           "title": "True Rumours",
@@ -144,23 +169,29 @@
           "image": "news.jpeg",
           "url": "https://true-rumours-five.vercel.app/"
         },
-        {
+         {
           "title": "Git Explore",
           "category": "React, Github rest api, firestore",
           "image": "git-rt.jpeg",
           "url": "https://rtgt.vercel.app/"
-        },
-        {
-          "title": "Piñasta",
-          "category": "React, APIs, Sanity, Google Oauth",
-          "image": "social.jpeg",
-          "url": "https://pinasta.netlify.app/"
-        },
+        }, 
+      {
+          "title": "OutReacher",
+          "category": "React, Tailwind",
+          "image": "job.jpeg",
+          "url": "https://out-reacher.vercel.app/"
+        },  
         {
           "title": "E-commerce",
           "category": "React, Next.js, Firebase",
           "image": "ama.jpg",
           "url": "https://amazon-clone-khushi.vercel.app"
+        },
+        {
+          "title": "Furrier",
+          "category": "React, Next.js, TailwindCSS",
+          "image": "cat.jpg",
+          "url": "https://furrier-six.vercel.app/"
         },
         {
           "title": "Purple Bell",
@@ -180,30 +211,12 @@
           "image": "tweet.jpg",
           "url": "https://twitter-word-counter.vercel.app"
         },
-      {
-          "title": "Clock Wallpaper",
-          "category": "React, APIs",
-          "image": "clkwall.jpeg",
-          "url": "https://clock-wallpaper.vercel.app/"
-        },
         {
-          "title": "Meditation Cave",
-          "category": "Website",
-          "image": "med1.jpg",
-          "url": "https://codepen.io/khushikothari/full/BaLPbQG"
-        },
-        {
-          "title": "Tic Tac Toe",
-          "category": "React",
-          "image": "ttt.jpg",
-          "url": "https://codepen.io/khushikothari/full/vYgmoNa"
-        }, 
-        {
-          "title": "Profile Card (CSS design)",
-          "category": "HTML, CSS, Bootstrap",
-          "image": "card.png",
-          "url": "https://profile-card-pied-three.vercel.app"
-        }
+          "title": "Virtual Piano",
+          "category": "JS",
+          "image": "piano.jpg",
+          "url": "https://keyboard-piano-by-khushi.vercel.app/"
+        }      
     ]  
   }
 }

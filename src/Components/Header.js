@@ -1,6 +1,7 @@
 import React from "react";
 import TypeWriter from "react-typewriter";
-import "../styles/global.css"
+import { Typewriter } from "react-simple-typewriter";
+import "../styles/global.css";
 
 const Header = ({ data }) => {
   if (data) {
@@ -61,10 +62,27 @@ const Header = ({ data }) => {
       <div className="row banner">
         <div className="banner-text">
           <h1 className="responsive-headline">
-            <TypeWriter typing={0.5}>{name ? `I'm ${name}.` : null}</TypeWriter>
+            {/* <TypeWriter typing={0.5}>{name ? `I'm ${name}.` : null}</TypeWriter> */}
+            I'm &nbsp;
+            <Typewriter
+              words={[
+                "Khushi Kothari.",
+                "a ReactJS Developer.",
+                "a Graphic Designer.",
+                "a User Experience Designer.",
+                "Khushi Kothari.",
+              ]}
+              loop={1}
+              cursor
+              cursorStyle="|"
+              typeSpeed={70}
+              deleteSpeed={50}
+              delaySpeed={1000}
+            />
           </h1>
           <h3>
-            {city}. <span>{occupation}</span>. {description}.
+            {/* {city}. <span>{occupation}</span>. {description}. */}
+            {description}
           </h3>
           <hr />
           <ul className="social">{networks}</ul>
@@ -75,9 +93,8 @@ const Header = ({ data }) => {
         <a className="smoothscroll" href="#portfolio">
           <i className="icon-down-circle animate-bounce"></i>
         </a>
-        <div className="h-11 w-44 bg-pink-300 animate-bounce z-100 border-black">Hello</div>
+        {/* <div className="h-11 w-44 bg-pink-300 animate-bounce z-100 border-black"></div> */}
       </p>
-      
     </header>
   );
 };
