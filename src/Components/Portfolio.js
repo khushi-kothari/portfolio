@@ -19,7 +19,7 @@ const Portfolio = ({ data }) => {
               <div className="overlay">
                 <div className="portfolio-item-meta">
                   <h3 style={{ color: "white" }}>{projects.title}</h3>
-                  <p style={{ color: "grey" }}>{projects.category}</p>
+                  <p style={{ color: "lightGrey" }}>{projects.category}</p>
                 </div>
               </div>
               <div className="link-icon" style={{ color: "lightGrey" }}>
@@ -36,8 +36,9 @@ const Portfolio = ({ data }) => {
     <section id="portfolio">
       <div className="row">
         <div className="twelve columns collapsed">
-          <h1 style={{ marginBottom: "70px" }}>Check Out Some of My Works.</h1>
-
+          <h1 style={{ marginBottom: "70px" }}>
+            Check Out Some of My <span className="fancy-heading">Works</span>.
+          </h1>
           <div id="portfolio-wrapper" className="bgrid-halves cf">
             {projects}
           </div>

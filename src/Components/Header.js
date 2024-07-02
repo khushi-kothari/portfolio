@@ -2,6 +2,7 @@ import React from "react";
 import TypeWriter from "react-typewriter";
 import { Typewriter } from "react-simple-typewriter";
 import "../styles/global.css";
+import logo from "./logo.png";
 
 const Header = ({ data }) => {
   if (data) {
@@ -23,6 +24,7 @@ const Header = ({ data }) => {
   return (
     <header id="home">
       <nav id="nav-wrap">
+        {/* <img src={logo} alt="logo" className=" h-4 w-4 inline" /> */}
         <a className="mobile-btn" href="#nav-wrap" title="Show navigation">
           Show navigation
         </a>
@@ -82,7 +84,9 @@ const Header = ({ data }) => {
           </h1>
           <h3>
             {/* {city}. <span>{occupation}</span>. {description}. */}
-            {description}
+            {/* {description} */}
+            Elevating <span>User Experiences</span> through empathy and{" "}
+            <span>Holistic Design Approach</span>.
           </h3>
           <hr />
           <ul className="social">{networks}</ul>
