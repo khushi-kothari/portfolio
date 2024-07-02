@@ -46,7 +46,7 @@ const Contact = ({ data }) => {
           <form onSubmit={submitForm}>
             <fieldset>
               <div>
-                <label htmlFor="contactName">
+                <label htmlFor="contactName" className="fancy-heading">
                   Name <span className="required">*</span>
                 </label>
                 <input
@@ -61,7 +61,7 @@ const Contact = ({ data }) => {
               </div>
 
               <div>
-                <label htmlFor="contactEmail">
+                <label htmlFor="contactEmail" className="fancy-heading">
                   Email <span className="required">*</span>
                 </label>
                 <input
@@ -76,7 +76,9 @@ const Contact = ({ data }) => {
               </div>
 
               <div>
-                <label htmlFor="contactSubject">Subject</label>
+                <label htmlFor="contactSubject" className="fancy-heading">
+                  Subject
+                </label>
                 <input
                   type="text"
                   defaultValue=""
@@ -89,7 +91,7 @@ const Contact = ({ data }) => {
               </div>
 
               <div>
-                <label htmlFor="contactMessage">
+                <label htmlFor="contactMessage" className="fancy-heading">
                   Message <span className="required">*</span>
                 </label>
                 <textarea
@@ -119,17 +121,19 @@ const Contact = ({ data }) => {
 
         <aside className="four columns footer-widgets">
           <div className="widget widget_contact">
-            <h4>Address and Phone</h4>
+            <h4>
+              <span className="fancy-heading text-white">Contact me</span>
+            </h4>
             <p className="address">
               {contactName}
               <br />
               {contactEmail}
-              <br />
+              {/* <br />
               <br />
               {street} <br />
               {city}, {state} {zip}
               <br />
-              <span>{phone}</span>
+              <span>{phone}</span> */}
             </p>
           </div>
         </aside>

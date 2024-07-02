@@ -57,7 +57,7 @@ const Resume = ({ data }) => {
       <div className="row work">
         <div className="three columns header-col">
           <h1>
-            <span>Experience</span>
+            <span className="fancy-heading">Experience</span>
           </h1>
         </div>
         <div className="nine columns main-col">{work}</div>
@@ -66,7 +66,7 @@ const Resume = ({ data }) => {
       <div className="row skill">
         <div className="three columns header-col">
           <h1>
-            <span>Skills</span>
+            <span className="fancy-heading">Skills</span>
           </h1>
         </div>
 

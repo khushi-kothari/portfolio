@@ -1,0 +1,42 @@
+{
+          "title": "Clock Wallpaper",
+          "category": "React, APIs",
+          "image": "clkwall.jpeg",
+          "url": "https://clock-wallpaper.vercel.app/"
+        },
+        {
+          "title": "Meditation Cave",
+          "category": "Website",
+          "image": "med1.jpg",
+          "url": "https://codepen.io/khushikothari/full/BaLPbQG"
+        },
+        {
+          "title": "Tic Tac Toe",
+          "category": "React",
+          "image": "ttt.jpg",
+          "url": "https://codepen.io/khushikothari/full/vYgmoNa"
+        }, 
+        {
+          "title": "Profile Card (CSS design)",
+          "category": "HTML, CSS, Bootstrap",
+          "image": "card.png",
+          "url": "https://profile-card-pied-three.vercel.app"
+        }
+
+        "bio": [ "👋 Hello, I'm Khushi Kothari,",
+"I am passionate about creating beautiful user-friendly interfaces that bring about positive change in society. I believe that small actions we take impact society in the long run.",
+"● I hold a Bachelor's degree in Engineering, majoring in Information & Communication Technology (ICT).",
+"● My web stack includes React.js, Next.js, Redux, TailwindCSS, Javascript, Typescript, and Firebase.",
+"● I love manipulating APIs from my frontend!",
+" ",
+"I'm always striving to grow and improve. My interest in reading non-fiction books and learning about psychology since childhood has shaped me into an individual who loves to grow daily into a better version of myself. Psychology helps me understand human behavior better, which informs my design approach. My interest in spirituality and meditation has been phenomenal in bringing out the best in me, enhancing critical thinking skills, increasing quality work hours, reducing burnouts, and providing better ways to heal from burnouts and brain fog, relax my mind, focus on work, and improve personal and professional relationships.",
+" ",
+"𝐖𝐡𝐲 𝐝𝐨 𝐈 𝐭𝐡𝐢𝐧𝐤 𝐔𝐗 𝐢𝐬 𝐚 𝐜𝐫𝐮𝐜𝐢𝐚𝐥 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐚 𝐰𝐞𝐛𝐩𝐚𝐠𝐞?",
+"By integrating a user-centered design approach, design psychology, and UX laws and principles, I create experiences that meet both user and company needs. My vision is to bring positive societal changes by taking a holistic design approach, considering the benefit of the whole system or society while also developing for user and company needs. I feel that whatever we create now is shifting societal norms. For example, platforms like Airbnbs, dating sites, food delivery, and transport apps make things more convenient daily, but it is important to consider their long-term societal impact.",
+" ",
+"𝐅𝐮𝐧 𝐅𝐚𝐜𝐭:",
+"In my free time, I love creating digital illustrations and exploring Buddha's teachings while living in Chiang Mai, Thailand. Meditation has provided me with profound insights and a sense of peace, enriching both my personal and professional life.",
+" ",
+"𝐋𝐞𝐭'𝐬 𝐂𝐨𝐧𝐧𝐞𝐜𝐭:",
+"I'm looking forward to connect and collaborate on projects that enhance user experience and design. Let's transform digital experiences into engaging, user-friendly platforms together. Looking forward to connecting!"],
+    

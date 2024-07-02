@@ -26,16 +26,12 @@ const About = ({ data }) => {
         </div>
         <div className="nine columns main-col">
           <h2 className="fancy-heading">About Me</h2>
-          {/* {bio.map((line, index) => (
-            <p key={index}>{line}</p>
-          ))} */}
-          {/* {bio.map((line, index) =>
-            line === " " ? <br key={index} /> : <p key={index}>{line}</p>
-          )} */}
+          <p className="leading-5 text-white">{bio}</p>
+          <br />
           <br />
           <div className="row">
             <div className="columns contact-details">
-              <h2>Contact Details</h2>
+              <h2 className="fancy-heading">Contact Details</h2>
               <p className="address">
                 <span>{name}</span>
                 {/* <br />
@@ -65,3 +61,19 @@ const About = ({ data }) => {
 };
 
 export default About;
+
+{
+  /* {bio.length > 0 ? (
+            bio.map((line, index) =>
+              line === " " ? (
+                <br key={index} />
+              ) : (
+                <p key={index} className="text-white">
+                  {line}
+                </p>
+              )
+            )
+          ) : (
+            <p>Loading...</p>
+          )} */
+}

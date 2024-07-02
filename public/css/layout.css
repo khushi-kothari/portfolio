@@ -28,12 +28,6 @@ body {
 /* b. Header Styles
 /* ------------------------------------------------------------------ */
 
-.fancy-heading {
-  font: 32px/1.9em "caveat", serif !important;
-  font-weight: bold !important;
-  color: #0d4c61;
-}
-
 header {
   position: relative;
   height: 800px;
@@ -157,7 +151,7 @@ header .scrolldown a:hover {
 
 /* nav-wrap */
 #nav-wrap {
-  font: 20px "caveat", sans-serif !important;
+  font: 22px "caveat", sans-serif !important;
   width: 100%;
   font-weight: bold !important;
   /* text-transform: uppercase; */
@@ -962,8 +956,8 @@ call-to-action .button {
 }
 
 #contact h4 {
-  font: 16px/24px "opensans-bold", sans-serif;
-  color: #ebeeee;
+  /* font: 16px/24px "opensans-bold", sans-serif; */
+  color: white !important;
   margin-bottom: 6px;
 }
 #contact p.lead {
@@ -979,7 +973,7 @@ call-to-action .button {
   margin-bottom: 30px;
 }
 #contact label {
-  font: 15px/24px "opensans-bold", sans-serif;
+  /* font: 15px/24px "opensans-bold", sans-serif; */
   margin: 12px 0;
   color: #ebeeee;
   display: inline-block;
@@ -1025,6 +1019,11 @@ call-to-action .button {
   color: #11abb0;
   font-size: 13px;
 }
+
+.widget h4 {
+  color: white !important;
+}
+
 #message-warning,
 #message-success {
   display: none;
@@ -1162,4 +1161,10 @@ footer .social-links li:first-child {
 }
 #go-top a:hover {
   background-color: #0f9095;
+}
+
+.fancy-heading {
+  font: 28px/1.9em "caveat", serif !important;
+  font-weight: bold !important;
+  color: #0d4c61;
 }
