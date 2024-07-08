@@ -615,7 +615,7 @@ ul#nav li a:hover {
   font-size: 18px;
   line-height: 30px;
   text-align: center;
-
+  padding: 10px 0px;
   opacity: 0;
   -moz-opacity: 0;
   filter: alpha(opacity=0);
@@ -624,32 +624,48 @@ ul#nav li a:hover {
   -moz-transition: opacity 0.3s ease-in-out;
   -o-transition: opacity 0.3s ease-in-out;
   transition: opacity 0.3s ease-in-out;
-
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  margin-left: -15px;
-  margin-top: -15px;
 }
 
-.link-icon {
-  padding: 50px 0;
+.work-container {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  width: 75%;
+  align-items: justify;
+  align-items: center;
 }
+
+/* .link-icon {
+  padding-top: 50px;
+} */
 
 .portfolio-item .item-wrap img {
   vertical-align: bottom;
 }
 .portfolio-item .portfolio-item-meta {
-  text-align: center;
+  text-align: justify;
   padding: 18px;
+  color: white;
 }
-.portfolio-item .portfolio-item-meta h5 {
-  font: 14px/21px "opensans-bold", sans-serif;
-  color: #fff;
+.portfolio-item .portfolio-item-meta h2 {
+  font: 32px/21px "Caveat", sans-serif;
+  font-weight: bold;
 }
-.portfolio-item .portfolio-item-meta p {
-  font: 12px/18px "opensans-light", sans-serif;
-  color: #c6c7c7;
+.portfolio-item .portfolio-item-meta .tech-stack {
+  font: 14px/20px "opensans", sans-serif;
+  padding: 20px 0px;
+  font-weight: normal;
+  margin-bottom: 0;
+  color: #ffd94a;
+}
+
+.tech-stack span {
+  font-weight: bold;
+  color: white;
+}
+
+.portfolio-item .portfolio-item-meta .work-desc {
+  font: 14px/20px "opensans", sans-serif;
   margin-bottom: 0;
 }
 

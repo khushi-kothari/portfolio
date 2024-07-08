@@ -16,14 +16,17 @@ const Portfolio = ({ data }) => {
                 style={{ height: "35vh !important" }}
                 width="100%"
               />
-              <div className="overlay">
-                <div className="portfolio-item-meta">
-                  <h3 style={{ color: "white" }}>{projects.title}</h3>
-                  <p style={{ color: "lightGrey" }}>{projects.category}</p>
+              <div id="overlay" className="overlay">
+                <div className="portfolio-item-meta work-container">
+                  <h2 style={{ color: "white" }}>{projects.title}</h2>
+                  <p className="tech-stack">
+                    <span>Tech-stack:</span> {projects.category}
+                  </p>
+                  <p className="work-desc">{projects.desc}</p>
+                  <div className="link-icon" style={{ color: "#a1a1a1" }}>
+                    <i className="fa fa-link"></i>
+                  </div>
                 </div>
-              </div>
-              <div className="link-icon" style={{ color: "lightGrey" }}>
-                <i className="fa fa-link"></i>
               </div>
             </a>
           </div>

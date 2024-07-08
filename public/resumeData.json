@@ -144,50 +144,58 @@
     "projects": [
        {
           "title": "Piñasta",
-          "category": "React, APIs, Sanity, Google Oauth",
+          "category": " Js, ReactJs, Firebase, Auth0, Sanity",
           "image": "social.jpeg",
+          "desc": "Piñasta (ñ: pronounced as 'nya' sound) is a healthy social media app. It emphasises personal reflection and mindfulness, integrating journal entries with photo sharing to promote introspection and meaningful engagement. This focus on mental well-being and personal growth sets it apart from platforms like Lemmy, Reddit, and Threads. It's a highly scalable app which includes features like real-time save, comment and upload of journal-pins, access control for proper deletion functionality, and a seamless search.",
           "url": "https://pin-journal.vercel.app/"
         },
         {
           "title": "True Rumours",
-          "category": "React, APIs, Stripe, Auth0",
+          "category": " JS, ReactJS, Auth0, News API & Stripe Payment Integration",
           "image": "news.jpeg",
+          "desc": "A carefully tailored app offering a unique user experience, similar to reading a newspaper, with ads and payment integration, and a seamlessly implemented search fetching data from a real-time API.",
           "url": "https://true-rumours-five.vercel.app/"
         },
          {
           "title": "Git Explore",
-          "category": "React, Github rest api, firestore",
+          "category": "ReactJS, Github RESTAPI, Firestore",
+          "desc": "Real-time Github Timeline Activities. Let's customize our search with filters to quickly find open issues, assignees and get ready to contribute to open source projects! It's a highly scalable app.",
           "image": "git-rt.jpeg",
           "url": "https://rtgt.vercel.app/"
         }, 
       {
           "title": "OutReacher",
-          "category": "React, Tailwind",
+          "category": "ReactJS, TailwindCSS",
           "image": "job.jpeg",
+          "desc": "Check out this futuristic design for an all-inclusive, accessible landing page, enhanced with subtle animations.",
           "url": "https://out-reacher.vercel.app/"
         },  
         {
           "title": "E-commerce",
-          "category": "React, Next.js, Firebase",
+          "category": "ReactJS, Next.js, Firebase, TailwindCSS",
           "image": "ama.jpg",
+          "desc": "I built a perfect clone of our all-time favorite, Amazon, following a tutorial by Sonny Sangha. Through this project, I learned to work with various technologies, design patterns, organising file structures, make a scalable project and coding best practices.",
           "url": "https://amazon-clone-khushi.vercel.app"
         },
         {
           "title": "Furrier",
-          "category": "React, Next.js, TailwindCSS",
+          "category": "ReactJS, Next.js, TailwindCSS",
           "image": "cat.jpg",
+          "desc": "A website for our beloved furry companions. I designed and developed this platform, starting from brainstorming new features as a product designer to identify what would quickly resonate with the audience. My goal was to make the app a go-to in the market. I delivered a fully coded, scalable solution.",
           "url": "https://furrier-six.vercel.app/"
         },
         {
           "title": "Twitter Character Counter",
-          "category": "JS",
+          "category": "HTML, CSS, JS",
           "image": "tweet.jpg",
+          "desc": "The Twitter Character Counter helps users count characters in their posts and offers options to copy text or share directly to Twitter, streamlining the posting process.",
           "url": "https://twitter-word-counter.vercel.app"
         },
         {
           "title": "Virtual Piano",
-          "category": "JS",
+          "category": "HTML, CSS, JS",
           "image": "piano.jpg",
+          "desc": "A unique project that skillfully combines the world of music with technology.",
           "url": "https://keyboard-piano-by-khushi.vercel.app/"
         }      
     ]  
