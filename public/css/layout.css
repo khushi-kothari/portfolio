@@ -217,7 +217,8 @@ ul#nav li a:hover {
   min-height: 20vh;
   width: 100%;
   overflow: hidden;
-  background: #161415 url("../images/portfolio/4leaf.png") no-repeat top center;
+  background: #161415 url("../images/portfolio/4leafquote.png") no-repeat top
+    center;
   /* background-size: cover !important; */
   /* -webkit-background-size: cover !important; */
   overflow: hidden;
@@ -233,7 +234,7 @@ ul#nav li a:hover {
 
 #about {
   background: #fff;
-  padding-top: 66px;
+  padding-top: 76px;
   padding-bottom: 66px;
   overflow: hidden;
   /* background: #161415 url("../images/portfolio/lavender-1.png") no-repeat top
