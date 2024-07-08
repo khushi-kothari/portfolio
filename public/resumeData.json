@@ -15,7 +15,7 @@
       "zip": ""
     },
     "website": "https://khushi-kothari-portfolio.vercel.app/",
-    "resumedownload": "https://github.com/khushi-kothari/Resume-Portfolio/raw/main/public/Khushi_Kothari_Resume.pdf",
+    "resumedownload": "https://github.com/khushi-kothari/Resume-Portfolio/raw/main/public/Resume.pdf",
     "social": [
       {
         "name": "linkedin",
@@ -177,18 +177,6 @@
           "category": "React, Next.js, TailwindCSS",
           "image": "cat.jpg",
           "url": "https://furrier-six.vercel.app/"
-        },
-        {
-          "title": "Purple Bell",
-          "category": "React",
-          "image": "veeterzy-UwBrS-qRMHo-unsplash.jpeg",
-          "url": "https://purplebell.vercel.app/"
-        },
-        {
-          "title": "Shopping Cart",
-          "category": "React",
-          "image": "shop-cart.jpeg",
-          "url": "https://shopping-cart-khushi.vercel.app/"
         },
         {
           "title": "Twitter Character Counter",

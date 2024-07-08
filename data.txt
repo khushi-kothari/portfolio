@@ -21,7 +21,22 @@
           "category": "HTML, CSS, Bootstrap",
           "image": "card.png",
           "url": "https://profile-card-pied-three.vercel.app"
-        }
+        },
+
+//can be edited and added
+
+        {
+          "title": "Purple Bell",
+          "category": "React",
+          "image": "veeterzy-UwBrS-qRMHo-unsplash.jpeg",
+          "url": "https://purplebell.vercel.app/"
+        },
+        {
+          "title": "Shopping Cart",
+          "category": "React",
+          "image": "shop-cart.jpeg",
+          "url": "https://shopping-cart-khushi.vercel.app/"
+        },
 
         "bio": [ "👋 Hello, I'm Khushi Kothari,",
 "I am passionate about creating beautiful user-friendly interfaces that bring about positive change in society. I believe that small actions we take impact society in the long run.",
