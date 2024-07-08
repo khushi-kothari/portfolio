@@ -47,9 +47,9 @@ const About = ({ data }) => {
               </p>
             </div>
             <div className="columns download">
-              <p>
-                <a href={resumeDownload} className="button">
-                  <i className="fa fa-download"></i>Download Resume
+              <p className="">
+                <a href={resumeDownload} className=" blur-button">
+                  <i className="fa fa-download mr-2"></i>Download Resume
                 </a>
               </p>
             </div>

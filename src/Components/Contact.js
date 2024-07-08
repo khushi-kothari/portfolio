@@ -46,7 +46,7 @@ const Contact = ({ data }) => {
           <form onSubmit={submitForm}>
             <fieldset>
               <div>
-                <label htmlFor="contactName" className="fancy-heading">
+                <label htmlFor="contactName" className="">
                   Name <span className="required">*</span>
                 </label>
                 <input
@@ -61,7 +61,7 @@ const Contact = ({ data }) => {
               </div>
 
               <div>
-                <label htmlFor="contactEmail" className="fancy-heading">
+                <label htmlFor="contactEmail" className="">
                   Email <span className="required">*</span>
                 </label>
                 <input
@@ -76,7 +76,7 @@ const Contact = ({ data }) => {
               </div>
 
               <div>
-                <label htmlFor="contactSubject" className="fancy-heading">
+                <label htmlFor="contactSubject" className="">
                   Subject
                 </label>
                 <input
@@ -91,7 +91,7 @@ const Contact = ({ data }) => {
               </div>
 
               <div>
-                <label htmlFor="contactMessage" className="fancy-heading">
+                <label htmlFor="contactMessage" className="">
                   Message <span className="required">*</span>
                 </label>
                 <textarea
@@ -106,7 +106,7 @@ const Contact = ({ data }) => {
 
               <div>
                 <button onClick={submitForm} type="submit" className="submit">
-                  Submit
+                  Ping Me
                 </button>
               </div>
             </fieldset>

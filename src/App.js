@@ -8,7 +8,6 @@ import Contact from "./Components/Contact";
 import Portfolio from "./Components/Portfolio";
 import "./styles/global.css";
 import "tailwindcss/tailwind.css";
-import "./App.css";
 
 const App = () => {
   const [resumeData, setResumeData] = useState({});
@@ -32,7 +31,9 @@ const App = () => {
         <Portfolio data={resumeData.portfolio} />
       </div>
       <div>
+        <div className="lavender"></div>
         <About data={resumeData.main} />
+        {/* <div className="lavender"></div> */}
         <Resume data={resumeData.resume} />
         <Contact data={resumeData.main} />
         <Footer data={resumeData.main} />

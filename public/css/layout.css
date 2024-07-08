@@ -21,7 +21,7 @@
 /* ------------------------------------------------------------------ */
 
 body {
-  background: #0f0f0f;
+  /* background: #0f0f0f; */
 }
 
 /* ------------------------------------------------------------------ */
@@ -29,7 +29,6 @@ body {
 /* ------------------------------------------------------------------ */
 
 header {
-  position: relative;
   height: 800px;
   min-height: 500px;
   width: 100%;
@@ -38,13 +37,11 @@ header {
   background-size: cover !important;
   -webkit-background-size: cover !important;
   text-align: center;
-  /* overflow: hidden;
+  overflow: hidden;
   background-attachment: fixed;
   background-position: center;
   background-repeat: no-repeat;
-  background-size: cover; */
-
-  /* Ensure the header is positioned correctly */
+  background-size: cover;
   position: relative;
 }
 
@@ -165,8 +162,8 @@ header .scrolldown a:hover {
 .opaque {
   /* background-color: #f0f0f0; */
   background: rgba(255, 255, 255, 0.65);
-  opacity: 80%;
-  backdrop-filter: blur(100px) !important;
+  opacity: 100%;
+  backdrop-filter: blur(10px) !important;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
@@ -216,15 +213,38 @@ ul#nav li a:hover {
   color: #f06000; //orange
 }
 
+.lavender {
+  min-height: 20vh;
+  width: 100%;
+  overflow: hidden;
+  background: #161415 url("../images/portfolio/4leaf.png") no-repeat top center;
+  /* background-size: cover !important; */
+  /* -webkit-background-size: cover !important; */
+  overflow: hidden;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
 /* ------------------------------------------------------------------ */
 /* c. About Section
 /* ------------------------------------------------------------------ */
 
 #about {
-  background: #2b2b2b;
-  padding-top: 96px;
+  background: #fff;
+  padding-top: 66px;
   padding-bottom: 66px;
   overflow: hidden;
+  /* background: #161415 url("../images/portfolio/lavender-1.png") no-repeat top
+    center; */
+  background-size: cover !important;
+  -webkit-background-size: cover !important;
+  overflow: hidden;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 #about a,
@@ -238,12 +258,14 @@ ul#nav li a:hover {
 
 #about h2 {
   font: 22px/30px "opensans-bold", sans-serif;
-  color: #fff;
+  color: #0d4c61;
   margin-bottom: 12px;
 }
 #about p {
   line-height: 30px;
-  color: #7a7a7a;
+  width: 80%;
+  align: justify;
+  /* color: #fff; */
 }
 #about .profile-pic {
   position: relative;
@@ -261,6 +283,7 @@ ul#nav li a:hover {
 #about .main-col {
   padding-right: 5%;
 }
+
 #about .download .button {
   margin-top: 6px;
   background: #444;
@@ -274,12 +297,51 @@ ul#nav li a:hover {
   font-size: 20px;
 }
 
+/* button is now blur-button */
+
+.blur-button {
+  margin-top: 30px !important;
+  padding: 55px 20px;
+  font-size: 1.2em;
+  color: #515151 !important;
+  background: radial-gradient(
+    circle,
+    rgba(255, 128, 44, 0.8) 0%,
+    rgba(255, 255, 255, 0.8) 40%
+  );
+  /* border: none; */
+  border-radius: 10px; /* Makes the button oval */
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  /* box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); */
+}
+
+.blur-button i {
+  padding-right: 10px;
+}
+
+.blur-button:hover {
+  background: radial-gradient(
+    circle,
+    rgba(255, 128, 44, 0.9) 0%,
+    rgba(255, 255, 255, 0.9) 45%
+  );
+}
+
 /* ------------------------------------------------------------------ */
 /* d. Resume Section
 /* ------------------------------------------------------------------ */
 
+.experience {
+  background: #ebeeee;
+  background: #161415 url("../images/portfolio/lavender-grey.png") no-repeat top
+    center;
+  background-size: cover !important;
+  -webkit-background-size: cover !important;
+}
+
 #resume {
-  background: #fff;
   padding-top: 90px;
   padding-bottom: 72px;
   overflow: hidden;
@@ -311,14 +373,13 @@ ul#nav li a:hover {
   padding-top: 9px;
 }
 #resume .main-col {
-  padding-right: 10%;
+  margin-right: 10%;
 }
 
 .education,
 .work {
-  margin-bottom: 48px;
+  /* margin-bottom: 48px; */
   padding-bottom: 24px;
-  border-bottom: 1px solid #e8e8e8;
 }
 #resume .info {
   font: 16px/24px "librebaskerville-italic", serif;
@@ -338,6 +399,11 @@ ul#nav li a:hover {
 /*----------------------------------------------*/
 /*	Skill Bars
 /*----------------------------------------------*/
+/* .skill {
+  background: #fff;
+  width: 100%;
+  padding-left: 5px;
+} */
 
 .bars {
   width: 95%;
@@ -916,10 +982,21 @@ call-to-action .button {
 /* ------------------------------------------------------------------ */
 
 #contact {
-  background: #191919;
+  background: #e8e8e8;
   padding-top: 96px;
   padding-bottom: 102px;
-  color: #636363;
+  color: #616161;
+  /* width: 100%;
+  background: #161415 url("../images/portfolio/forest.png") no-repeat top center;
+  background-size: cover !important;
+  -webkit-background-size: cover !important;
+  text-align: center;
+  overflow: hidden;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative; */
 }
 #contact .section-head {
   margin-bottom: 42px;
@@ -927,18 +1004,17 @@ call-to-action .button {
 
 #contact a,
 #contact a:visited {
-  color: #11abb0;
+  color: #616161;
 }
 #contact a:hover,
 #contact a:focus {
-  color: #fff;
+  color: #818181;
 }
 
 #contact h1 {
   font: 18px/24px "opensans-bold", sans-serif;
   text-transform: uppercase;
   letter-spacing: 3px;
-  color: #ebeeee;
   margin-bottom: 6px;
 }
 #contact h1 span {
@@ -952,18 +1028,26 @@ call-to-action .button {
   line-height: 72px;
   text-align: left;
   float: left;
-  color: #ebeeee;
 }
 
 #contact h4 {
   /* font: 16px/24px "opensans-bold", sans-serif; */
-  color: white !important;
+  color: #616161;
   margin-bottom: 6px;
 }
+
+#contact p {
+  color: #919191;
+  font-weight: bold;
+}
+
 #contact p.lead {
   font: 18px/36px "opensans-light", sans-serif;
   padding-right: 3%;
+  font-weight: bold;
+  color: #616161;
 }
+
 #contact .header-col {
   padding-top: 6px;
 }
@@ -975,7 +1059,7 @@ call-to-action .button {
 #contact label {
   /* font: 15px/24px "opensans-bold", sans-serif; */
   margin: 12px 0;
-  color: #ebeeee;
+  color: #616161;
   display: inline-block;
   float: left;
   width: 26%;
@@ -984,8 +1068,8 @@ call-to-action .button {
 #contact textarea,
 #contact select {
   padding: 18px 20px;
-  color: #eee;
-  background: #373233;
+  color: black;
+  background: #c8cfcf;
   margin-bottom: 42px;
   border: 0;
   outline: none;
@@ -996,25 +1080,37 @@ call-to-action .button {
 #contact input:focus,
 #contact textarea:focus,
 #contact select:focus {
-  color: #fff;
-  background-color: #11abb0;
+  color: black;
+  background-color: #bdbdbd;
 }
 #contact button.submit {
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  color: #fff;
-  background: #0d0d0d;
-  border: none;
-  cursor: pointer;
-  height: auto;
-  display: inline-block;
-  border-radius: 3px;
+  padding: 55px 20px;
+  font-size: 1.2em;
+  font-weight: bold;
+  lettr-spacing: 3rem;
+  color: #616161 !important;
   margin-left: 26%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 128, 44, 0.8) 0%,
+    rgba(232, 232, 232, 0.8) 45%
+  );
+  border-radius: 10px; /* Makes the button oval */
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
+
 #contact button.submit:hover {
-  color: #0d0d0d;
-  background: #fff;
+  background: radial-gradient(
+    circle,
+    rgba(255, 128, 44, 0.9) 0%,
+    rgba(232, 232, 232, 0.9) 55%
+  );
 }
+
+/* 211, 160, 231 */
+
 #contact span.required {
   color: #11abb0;
   font-size: 13px;
@@ -1075,20 +1171,34 @@ call-to-action .button {
 
 footer {
   padding-top: 48px;
-  margin-bottom: 48px;
+  padding-bottom: 48px;
   color: #303030;
   font-size: 14px;
-  text-align: center;
   position: relative;
+  background: #161415 url("../images/portfolio/forest.png") no-repeat top center;
+  background-size: cover !important;
+  -webkit-background-size: cover !important;
+  text-align: center;
+  background-attachment: fixed;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+footer .content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
 }
 
 footer a,
 footer a:visited {
-  color: #525252;
+  color: #fff;
 }
 footer a:hover,
 footer a:focus {
-  color: #fff;
+  color: #f06000;
 }
 
 /* copyright */
@@ -1101,6 +1211,7 @@ footer .copyright li {
   margin: 0;
   padding: 0;
   line-height: 24px;
+  color: #a1a1a1;
 }
 .ie footer .copyright li {
   display: inline;
@@ -1146,7 +1257,7 @@ footer .social-links li:first-child {
   display: block;
   width: 60px;
   height: 60px;
-  background-color: #525252;
+  background-color: #515151;
 
   -webkit-transition: all 0.2s ease-in-out;
   -moz-transition: all 0.2s ease-in-out;
@@ -1160,7 +1271,7 @@ footer .social-links li:first-child {
   border-radius: 100%;
 }
 #go-top a:hover {
-  background-color: #0f9095;
+  background-color: #f06000;
 }
 
 .fancy-heading {

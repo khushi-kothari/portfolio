@@ -39,7 +39,7 @@ const Resume = ({ data }) => {
   }
 
   return (
-    <section id="resume">
+    <>
       {/* <div className="row education">
         <div className="three columns header-col">
           <h1>
@@ -53,32 +53,35 @@ const Resume = ({ data }) => {
           </div>
         </div>
       </div> */}
-
-      <div className="row work">
-        <div className="three columns header-col">
-          <h1>
-            <span className="fancy-heading">Experience</span>
-          </h1>
+      <div id="resume" className="experience">
+        <div className="row work">
+          <div className="three columns header-col">
+            <h1>
+              <span className="fancy-heading">Experience</span>
+            </h1>
+          </div>
+          <div className="nine columns main-col">{work}</div>
         </div>
-        <div className="nine columns main-col">{work}</div>
       </div>
+      {/* <div className="lavender"></div> */}
+      <div id="resume" className="resume-white">
+        <div className="row skill">
+          <div className="three columns header-col">
+            <h1>
+              <span className="fancy-heading">Skills</span>
+            </h1>
+          </div>
 
-      <div className="row skill">
-        <div className="three columns header-col">
-          <h1>
-            <span className="fancy-heading">Skills</span>
-          </h1>
-        </div>
-
-        <div className="nine columns main-col">
-          <p>{skillmessage}</p>
-          <div className="h-10 w-full bg-black text-white">&nbsp;</div>
-          <div className="bars">
-            <ul className="skills">{skills}</ul>
+          <div className="nine columns main-col">
+            <p>{skillmessage}</p>
+            <div className="h-10 w-full bg-black text-white">&nbsp;</div>
+            <div className="bars">
+              <ul className="skills">{skills}</ul>
+            </div>
           </div>
         </div>
       </div>
-    </section>
+    </>
   );
 };
 

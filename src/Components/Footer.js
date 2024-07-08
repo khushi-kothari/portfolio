@@ -16,7 +16,7 @@ const Footer = ({ data }) => {
   return (
     <footer>
       <div className="row">
-        <div className="twelve columns">
+        <div className="twelve columns content">
           <ul className="social-links">{networks}</ul>
 
           <ul className="copyright">
