@@ -53,7 +53,7 @@ const Resume = ({ data }) => {
           </div>
         </div>
       </div> */}
-      <div id="resume" className="experience">
+      <div id="resume" className="resume experience">
         <div className="row work">
           <div className="three columns header-col">
             <h1>
@@ -64,7 +64,7 @@ const Resume = ({ data }) => {
         </div>
       </div>
       {/* <div className="lavender"></div> */}
-      <div id="resume" className="resume-white">
+      <div id="resume" className="resume resume-white">
         <div className="row skill">
           <div className="three columns header-col">
             <h1>

@@ -106,7 +106,7 @@ const Contact = ({ data }) => {
 
               <div>
                 <button onClick={submitForm} type="submit" className="submit">
-                  Let's Connect
+                  Send Message
                 </button>
               </div>
             </fieldset>
