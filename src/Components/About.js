@@ -16,17 +16,33 @@ const About = ({ data }) => {
 
   return (
     <section id="about">
-      <div className="row">
+      <div className="row about-container">
         <div className="three columns">
           <img
             className="profile-pic"
             src={profilepic}
-            alt="Sonny's Profile Pic"
+            alt="Khushi's Profile Pic"
           />
         </div>
         <div className="nine columns main-col">
           <h2 className="fancy-heading">About Me</h2>
-          <p className="leading-5 text-white">{bio}</p>
+          <p className="leading-5 text-white">
+            <h3 className="text-left">
+              I have a passion for creating a <span>Positive Change</span> with
+              user-friendly interfaces.
+            </h3>
+            I specialize in manipulating APIs from the frontend, integrating
+            user-centered design, psychology, and UX principles to create
+            experiences that benefit both users and society.
+            <br />
+            <br />
+            My lifelong interest in psychology and non-fiction has shaped me
+            into someone who strives for daily self-improvement. Spirituality
+            and meditation have been pivotal in enhancing my critical thinking,
+            reducing burnout, and improving relationships. Let's collaborate to
+            transform digital experiences into engaging, user-friendly
+            platforms!
+          </p>
           <br />
           <br />
           <div className="row">

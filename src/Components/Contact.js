@@ -30,11 +30,11 @@ const Contact = ({ data }) => {
   return (
     <section id="contact">
       <div className="row section-head">
-        <div className="two columns header-col">
+        {/* <div className="two columns header-col">
           <h1>
             <span>Get In Touch.</span>
           </h1>
-        </div>
+        </div> */}
 
         <div className="ten columns">
           <p className="lead">{contactMessage}</p>
@@ -106,7 +106,7 @@ const Contact = ({ data }) => {
 
               <div>
                 <button onClick={submitForm} type="submit" className="submit">
-                  Ping Me
+                  Let's Connect
                 </button>
               </div>
             </fieldset>

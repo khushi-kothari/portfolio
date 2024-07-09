@@ -56,6 +56,7 @@ header .banner {
   display: inline-block;
   vertical-align: middle;
   margin: 0 auto;
+  margin-top: -30px;
   width: 85%;
   padding-bottom: 30px;
   text-align: center;
@@ -233,12 +234,7 @@ ul#nav li a:hover {
 /* ------------------------------------------------------------------ */
 
 #about {
-  background: #fff;
-  padding-top: 76px;
-  padding-bottom: 66px;
-  overflow: hidden;
-  /* background: #161415 url("../images/portfolio/lavender-1.png") no-repeat top
-    center; */
+  background: #161415 url("../images/portfolio/grey.png") no-repeat top center;
   background-size: cover !important;
   -webkit-background-size: cover !important;
   overflow: hidden;
@@ -246,6 +242,27 @@ ul#nav li a:hover {
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+}
+
+#about .about-container {
+  background: #fff;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  overflow: hidden;
+  background: #161415 url("../images/portfolio/about-gradient.png") no-repeat
+    top center;
+  background-size: cover !important;
+  -webkit-background-size: cover !important;
+  overflow: hidden;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* margin: 0px 30px; */
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  border-radius: 30px;
 }
 
 #about a,
@@ -257,22 +274,44 @@ ul#nav li a:hover {
   color: #11abb0;
 }
 
-#about h2 {
-  font: 22px/30px "opensans-bold", sans-serif;
+#about h2,
+#about h3 span {
+  font: 32px/30px "caveat", sans-serif !important;
+  font-weight: bold !important;
   color: #0d4c61;
   margin-bottom: 12px;
 }
-#about p {
-  line-height: 30px;
-  width: 80%;
-  align: justify;
-  /* color: #fff; */
+#about h3 {
+  font: 28px/34px "opensans", sans-serif;
+  font-weight: light;
+  color: #318caa;
+  padding: 10px 0px;
+  margin-bottom: 12px;
 }
+
+#about p {
+  line-height: 26px;
+  width: 85%;
+  text-align: justify;
+  color: #585858;
+  font-weight: semibold;
+}
+
+#about .contact-detials {
+  display: flex;
+  align-items: center;
+  justify-items: center;
+  padding-top: -40px !important;
+  margin-left: 0px;
+  padding-left: 0px;
+}
+
 #about .profile-pic {
   position: relative;
-  width: 120px;
-  height: 120px;
+  width: 230px;
+  height: 230px;
   border-radius: 100%;
+  margin-left: 30px;
 }
 #about .contact-details {
   width: 41.66667%;
@@ -281,9 +320,9 @@ ul#nav li a:hover {
   width: 58.33333%;
   padding-top: 6px;
 }
-#about .main-col {
+/* #about .main-col {
   padding-right: 5%;
-}
+} */
 
 #about .download .button {
   margin-top: 6px;
@@ -308,10 +347,10 @@ ul#nav li a:hover {
   background: radial-gradient(
     circle,
     rgba(255, 128, 44, 0.8) 0%,
-    rgba(255, 255, 255, 0.8) 40%
+    rgba(255, 255, 255, 0) 40%
   );
-  /* border: none; */
-  border-radius: 10px; /* Makes the button oval */
+  border: none;
+  border-radius: 10px;
   backdrop-filter: blur(10px);
   cursor: pointer;
   transition: all 0.3s ease;
@@ -326,8 +365,8 @@ ul#nav li a:hover {
   background: radial-gradient(
     circle,
     rgba(255, 128, 44, 0.9) 0%,
-    rgba(255, 255, 255, 0.9) 45%
-  );
+    rgba(255, 255, 255, 0) 45%
+  ); /* Changed 0.9 to 0 for transparency */
 }
 
 /* ------------------------------------------------------------------ */
@@ -344,7 +383,7 @@ ul#nav li a:hover {
 
 #resume {
   padding-top: 90px;
-  padding-bottom: 72px;
+  padding-bottom: 90px;
   overflow: hidden;
 }
 
@@ -361,6 +400,7 @@ ul#nav li a:hover {
   font: 18px/24px "opensans-bold", sans-serif;
   text-transform: uppercase;
   letter-spacing: 1px;
+  padding-bottom: 20px;
 }
 #resume h1 span {
   border-bottom: 3px solid #11abb0;
@@ -656,17 +696,18 @@ ul#nav li a:hover {
   padding: 20px 0px;
   font-weight: normal;
   margin-bottom: 0;
-  color: #ffd94a;
+  color: #ecdb9d;
 }
 
 .tech-stack span {
   font-weight: bold;
-  color: white;
+  color: #e1e1e1;
 }
 
 .portfolio-item .portfolio-item-meta .work-desc {
   font: 14px/20px "opensans", sans-serif;
   margin-bottom: 0;
+  color: #c1c1c1;
 }
 
 /* on hover */
@@ -1000,11 +1041,12 @@ call-to-action .button {
 
 #contact {
   background: #e8e8e8;
-  padding-top: 96px;
-  padding-bottom: 102px;
+  padding-top: 76px;
+  padding-bottom: 50px;
   color: #616161;
-  /* width: 100%;
-  background: #161415 url("../images/portfolio/forest.png") no-repeat top center;
+  width: 100%;
+  background: #161415 url("../images/portfolio/contact-gradient.png") no-repeat
+    top center;
   background-size: cover !important;
   -webkit-background-size: cover !important;
   text-align: center;
@@ -1013,7 +1055,7 @@ call-to-action .button {
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
-  position: relative; */
+  position: relative;
 }
 #contact .section-head {
   margin-bottom: 42px;
@@ -1051,6 +1093,7 @@ call-to-action .button {
   /* font: 16px/24px "opensans-bold", sans-serif; */
   color: #616161;
   margin-bottom: 6px;
+  text-transform: uppercase;
 }
 
 #contact p {
@@ -1061,12 +1104,15 @@ call-to-action .button {
 #contact p.lead {
   font: 18px/36px "opensans-light", sans-serif;
   padding-right: 3%;
+  margin-left: 240px;
+  text-align: left;
   font-weight: bold;
   color: #616161;
 }
 
 #contact .header-col {
   padding-top: 6px;
+  text-align: left !important;
 }
 
 /* contact form */
@@ -1106,24 +1152,29 @@ call-to-action .button {
   font-weight: bold;
   lettr-spacing: 3rem;
   color: #616161 !important;
-  margin-left: 26%;
+  /* margin-left: 26%; */
   background: radial-gradient(
     circle,
     rgba(255, 128, 44, 0.8) 0%,
-    rgba(232, 232, 232, 0.8) 45%
+    rgba(232, 232, 232, 0) 45%
   );
+  border: none;
   border-radius: 10px; /* Makes the button oval */
   backdrop-filter: blur(10px);
   cursor: pointer;
   transition: all 0.3s ease;
+  margin-right: 300px;
 }
 
 #contact button.submit:hover {
   background: radial-gradient(
     circle,
     rgba(255, 128, 44, 0.9) 0%,
-    rgba(232, 232, 232, 0.9) 55%
+    rgba(232, 232, 232, 0) 55%
   );
+}
+#contact .widget {
+  text-align: left;
 }
 
 /* 211, 160, 231 */
@@ -1131,10 +1182,6 @@ call-to-action .button {
 #contact span.required {
   color: #11abb0;
   font-size: 13px;
-}
-
-.widget h4 {
-  color: white !important;
 }
 
 #message-warning,
