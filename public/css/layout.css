@@ -29,7 +29,7 @@ body {
 /* ------------------------------------------------------------------ */
 
 header {
-  height: 800px;
+  height: 100vh;
   min-height: 500px;
   width: 100%;
   background: #161415 url("../images/portfolio/Mountain2.jpg") no-repeat top
