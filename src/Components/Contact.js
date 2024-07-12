@@ -1,30 +1,81 @@
-import React, { useState } from "react";
+import React, { useRef, useState } from "react";
+import emailjs, { EmailJSResponseStatus } from "@emailjs/browser";
+import { ToastContainer, toast } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 const Contact = ({ data }) => {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [subject, setSubject] = useState("");
   const [message, setMessage] = useState("");
+  const [emailError, setEmailError] = useState("");
 
   if (data) {
     var contactName = data.name;
-    var street = data.address.street;
-    var city = data.address.city;
-    var state = data.address.state;
-    var zip = data.address.zip;
-    var phone = data.phone;
     var contactEmail = data.email;
     var contactMessage = data.contactmessage;
   }
 
-  const submitForm = () => {
-    window.open(
-      `mailto:${contactEmail}?subject=${encodeURIComponent(
-        subject
-      )}&body=${encodeURIComponent(name)} (${encodeURIComponent(
-        email
-      )}): ${encodeURIComponent(message)}`
-    );
+  const formRef = useRef();
+
+  const notifySuccess = (message) => toast.success(message);
+  const notifyError = (message) => toast.error(message);
+
+  const validateEmail = (email) => {
+    const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    return re.test(String(email).toLowerCase());
+  };
+
+  const submitForm = async (e) => {
+    e.preventDefault();
+
+    if (!validateEmail(email)) {
+      setEmailError("Please enter a valid email address.");
+      return;
+    }
+
+    if (!name || !message) {
+      alert("Please fill in all the required fields marked with a *");
+      notifyError("Please fill in all the required fields marked with a *");
+      return;
+    }
+
+    const templateParams = {
+      from_name: formRef.current.from_name.value,
+      from_email: formRef.current.from_email.value,
+      subject: formRef.current.subject.value,
+      message: formRef.current.message.value,
+    };
+
+    console.log(templateParams);
+
+    try {
+      const response = await emailjs.send(
+        "service_fkryaq3",
+        "template_fsizu2g",
+        templateParams,
+        {
+          publicKey: "e8-cWZKBwg5W9k-Ib",
+        }
+      );
+      console.log("SUCCESS!", response.status, response.text);
+      alert("Message sent successfully!");
+      notifySuccess("Message sent successfully!");
+
+      setName("");
+      setEmail("");
+      setSubject("");
+      setMessage("");
+      setEmailError("");
+    } catch (err) {
+      if (err instanceof emailjs.EmailJSResponseStatus) {
+        console.log("EMAILJS FAILED...", err);
+      } else {
+        console.log("ERROR", err);
+      }
+      alert("Failed to send the message. Please try again.");
+      notifyError("Failed to send the message. Please try again.");
+    }
   };
 
   return (
@@ -43,7 +94,7 @@ const Contact = ({ data }) => {
 
       <div className="row">
         <div className="eight columns">
-          <form onSubmit={submitForm}>
+          <form ref={formRef} onSubmit={submitForm}>
             <fieldset>
               <div>
                 <label htmlFor="contactName" className="">
@@ -55,26 +106,28 @@ const Contact = ({ data }) => {
                   value={name}
                   size="35"
                   id="contactName"
-                  name="contactName"
+                  name="from_name"
                   onChange={(e) => setName(e.target.value)}
+                  required
                 />
               </div>
 
               <div>
+                {emailError && <p className="error-text">{emailError}</p>}
                 <label htmlFor="contactEmail" className="">
-                  Email <span className="required">*</span>
+                  Email
+                  {/* <span className="required">*</span> */}
                 </label>
                 <input
-                  type="text"
+                  type="email"
                   defaultValue=""
                   value={email}
                   size="35"
                   id="contactEmail"
-                  name="contactEmail"
+                  name="from_email"
                   onChange={(e) => setEmail(e.target.value)}
                 />
               </div>
-
               <div>
                 <label htmlFor="contactSubject" className="">
                   Subject
@@ -85,7 +138,7 @@ const Contact = ({ data }) => {
                   value={subject}
                   size="35"
                   id="contactSubject"
-                  name="contactSubject"
+                  name="subject"
                   onChange={(e) => setSubject(e.target.value)}
                 />
               </div>
@@ -100,7 +153,8 @@ const Contact = ({ data }) => {
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   id="contactMessage"
-                  name="contactMessage"
+                  name="message"
+                  required
                 ></textarea>
               </div>
 
@@ -111,12 +165,7 @@ const Contact = ({ data }) => {
               </div>
             </fieldset>
           </form>
-
-          <div id="message-warning"> Error boy</div>
-          <div id="message-success">
-            <i className="fa fa-check"></i>Your message was sent, thank you!
-            <br />
-          </div>
+          {/* <ToastContainer /> */}
         </div>
 
         <aside className="four columns footer-widgets">
@@ -128,12 +177,6 @@ const Contact = ({ data }) => {
               {contactName}
               <br />
               {contactEmail}
-              {/* <br />
-              <br />
-              {street} <br />
-              {city}, {state} {zip}
-              <br />
-              <span>{phone}</span> */}
             </p>
           </div>
         </aside>
@@ -143,3 +186,9 @@ const Contact = ({ data }) => {
 };
 
 export default Contact;
+
+// let street = data.address.street;
+// let city = data.address.city;
+// let state = data.address.state;
+// let zip = data.address.zip;
+// let phone = data.phone;

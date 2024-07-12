@@ -1184,6 +1184,14 @@ call-to-action .button {
   font-size: 13px;
 }
 
+#contact .error-text {
+  color: #dc2626;
+  text-align: left;
+  margin-left: 300px;
+  margin-top: -1rem !important;
+  margin-bottom: 1rem !important;
+}
+
 #message-warning,
 #message-success {
   display: none;
